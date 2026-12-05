@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"511326238916ac7c54a55f4703552cf54b6ec2b23032d87cee458d98aec9c2f9","summary":"自动 360 改为真正发出请求才计一次；冷启动已在 D、上电后很快挂 D 也会触发；不再要求车速为 0，退出交给原厂按车速处理。","versionCode":615}

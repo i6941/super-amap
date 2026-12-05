@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"577753fb91333883c0359a01b8fa41b4a531dfff5f3df4ec30e0d7f645bae0ab","summary":"主包沿用 code229。本次更新转接包，修复自动 360 在冷启动已挂 D、快速挂 D 和原厂影像晚就绪时不触发的问题。","versionCode":26000229}
