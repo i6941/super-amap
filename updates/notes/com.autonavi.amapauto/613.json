@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"e099abb9fd2640bdb025f461f954ba1a2acd49dd28d85de6c599b4729af85599","summary":"修复转接包读取旧主包安装请求失败。若旧版安装失败，请先手动覆盖本转接包。","versionCode":613}
