@@ -2,6 +2,15 @@
 
 按 GitHub Release 倒序记录。每条标注首次引入该改动的 `code`。发布时从上一公开版算起，汇总本次 APK 带上的变化，并标明实车验证范围。内部对照构建另列。
 
+## v0.23.13 · 右桌面 9.5 接管实验 · code233 / LX 转接包 code619
+
+适配广汽埃安 LX（Android 8.1）。主包升级到 code233，LX 转接包升级到 code619；两包需配对安装。
+
+- **主包 code233**：给 `SuperWidgetBridgeService` 补 `xyz.aaron.superamap.widget.launcherProtocol=1`；只强制 renderType=2 的 p2 分支；收到 Launcher Surface 后单一路径创建 p2；首帧与移除带 attach/remove 序号，旧回调会被忽略。
+- **转接包 code619**：取消 `3006==3` 接管门槛；移除事务没有回调时本地完成并记 `remove_local_fallback`；`FAULTED` 可重试；首帧前 `PAUSED` 仍接受当前 attach 的首帧。
+- **恢复包**：主包 code234、转接包 code620；如候选异常，手动覆盖对应恢复包。
+- **验证范围**：离线签名、Manifest 和 DEX 范围核对通过；右桌面接管、左飞屏和冷启动尚未实车验证。
+
 ## v0.23.12 · 自动 360 触发修复 · code229 / LX 转接包 code615
 
 适配广汽埃安 LX（Android 8.1）。主包沿用 code229，转接包升级到 code615。
