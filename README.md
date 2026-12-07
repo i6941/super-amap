@@ -2,7 +2,7 @@
 
 **[下载主包和转接包（GitHub Releases）](https://github.com/i6941/super-amap/releases)**
 
-当前版本为 [v0.23.16 · 高级设置 4 分页与 C 屏安全区收口 · code254 / LX 转接包 code640](https://github.com/i6941/super-amap/releases/tag/v0.23.16-code254-relay640)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
+当前版本为 [v0.23.17 · 飞屏放大/服务区紧贴/竖向进度条 & 反馈兜底 · code255 / LX 转接包 code640](https://github.com/i6941/super-amap/releases/tag/v0.23.17-code255-relay640)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
 
 [埃安 LX 改造笔记和排错经验](docs/aion-lx-engineering-notes.md)
 
