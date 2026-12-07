@@ -2,7 +2,7 @@
 
 **[下载主包和转接包（GitHub Releases）](https://github.com/i6941/super-amap/releases)**
 
-当前版本为 [v0.23.20 · 在线扩展热更新列表 & 独立语音唤醒测试 (小爱同学) · code258 / super-voice code1](https://github.com/i6941/super-amap/releases/tag/v0.23.20-code258-voice1)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
+当前版本为 [v0.23.21 · 区间测速胶囊放大加粗 & 进度条拉长顶对齐 · code259](https://github.com/i6941/super-amap/releases/tag/v0.23.21-code259)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
 
 [埃安 LX 改造笔记和排错经验](docs/aion-lx-engineering-notes.md)
 
