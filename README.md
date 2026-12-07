@@ -2,7 +2,7 @@
 
 **[下载主包和转接包（GitHub Releases）](https://github.com/i6941/super-amap/releases)**
 
-当前版本为 [v0.23.23 · 全览进度条右移 & 区间限速蓝圈对齐主屏 · code261](https://github.com/i6941/super-amap/releases/tag/v0.23.23-code261)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
+当前版本为 [v0.23.24 · 全览进度条靠右含拥堵红黄绿分段 & 统一高德蓝 & 修复扩展下载 · code262](https://github.com/i6941/super-amap/releases/tag/v0.23.24-code262)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
 
 [埃安 LX 改造笔记和排错经验](docs/aion-lx-engineering-notes.md)
 

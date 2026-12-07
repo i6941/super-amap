@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"fc343bc8bb1af4865fa4b26c9516088f63d7bade8eb8e87210ff2541d9909de4","summary":"全览进度条右移至贴边(x=1860..1874)并接入实时拥堵红黄绿分段；统一三个蓝色；修复语音扩展下载SecurityException","versionCode":26000262}
