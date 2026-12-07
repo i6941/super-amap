@@ -2,7 +2,7 @@
 
 **[下载主包和转接包（GitHub Releases）](https://github.com/i6941/super-amap/releases)**
 
-当前版本为 [v0.23.18 · 语音退出仅停导航 & 飞屏路口日志采集 · code256 / LX 转接包 code641](https://github.com/i6941/super-amap/releases/tag/v0.23.18-code256-relay641)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
+当前版本为 [v0.23.19 · 飞屏黑卡片等比放大对齐 & 区间测速胶囊 & CrossView 对齐 · code257 / LX 转接包 code642](https://github.com/i6941/super-amap/releases/tag/v0.23.19-code257-relay642)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
 
 [埃安 LX 改造笔记和排错经验](docs/aion-lx-engineering-notes.md)
 
