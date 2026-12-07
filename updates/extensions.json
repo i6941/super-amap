@@ -5,10 +5,10 @@
       "id": "super-voice",
       "title": "超级语音唤醒测试",
       "summary": "离线 Sherpa-ONNX 中文唤醒词（小爱同学/你好问问）与车机麦克风并发实测",
-      "package": "xyz.aaron.supervoice",
+      "package": "com.aaronlab.supervoice",
       "versionCode": 1,
       "versionName": "0.1.0-kws",
-      "sha256": "ca5815a5ddedd7d1eb4a756bc99c45a1369894cc8b1a3172522a065166918e44",
+      "sha256": "b9c8a17bb1a19b197e837a8b059106cb543f6a7e60e274c498a86a5e9922c0b9",
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "size": 14062500,
       "url": "https://github.com/i6941/super-amap/releases/download/v0.23.20-code258-voice1/super-voice-kws-code1.apk"
