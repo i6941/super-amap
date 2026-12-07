@@ -1,0 +1,52 @@
+name: 问题反馈 / Bug 反馈
+description: 按提示填写版本号、现象和照片即可，不会填也可以直接贴图
+title: "[反馈] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量提供版本号和一张手机实拍照片，能大大加快定位速度。
+  - type: input
+    id: versions
+    attributes:
+      label: 主包 & 转接包版本号
+      description: 打开车机「超级高德 → 高级设置」，页面顶部有显示（例如：code254 / code640）
+      placeholder: "例如：主包 code254 / 转接包 code640"
+    validations:
+      required: true
+  - type: dropdown
+    id: car_model
+    attributes:
+      label: 车机型号与仪表情况
+      options:
+        - "广汽埃安 LX（仪表左侧胎压常驻不隐藏）"
+        - "广汽埃安 LX（仪表左侧胎压可自动隐藏）"
+        - "其他埃安车型 / 不确定"
+    validations:
+      required: true
+  - type: checkboxes
+    id: area
+    attributes:
+      label: 问题涉及哪个功能（可多选）
+      options:
+        - label: "C 屏 / 仪表飞屏显示或遮挡"
+        - label: "右桌面（主屏桌面）地图接管"
+        - label: "开机自动 360"
+        - label: "座椅通风/加热 / 空调联动 / 冷凝水"
+        - label: "开机热点 / USB ADB / 网络 ADB"
+        - label: "在线更新 / 下载安装"
+        - label: "主屏导航卡顿或闪退"
+  - type: textarea
+    id: description
+    attributes:
+      label: 具体现象与复现步骤
+      description: 尽量写清楚“做了什么操作 → 出现了什么异常 → 车上有没有特殊提示”
+      placeholder: "例如：冷启动挂 D 挡后，360 没有自动弹出；或者右桌面显示黑屏..."
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: 手机实拍照片 / 诊断信息（可选，强烈建议贴图）
+      description: 把手机拍的中控屏或仪表盘照片直接拖到这里即可；如在「调试与诊断」保存了诊断，也可贴在这里。

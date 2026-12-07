@@ -2,9 +2,16 @@
 
 **[下载主包和转接包（GitHub Releases）](https://github.com/i6941/super-amap/releases)**
 
-当前版本为 [v0.23.13 · 主包 code233 / LX 转接包 code619](https://github.com/i6941/super-amap/releases/tag/v0.23.13-rightdesktop233)。车机可从「超级高德设置 → 在线更新」手动确认安装。
+当前版本为 [v0.23.16 · 高级设置 4 分页与 C 屏安全区收口 · code254 / LX 转接包 code640](https://github.com/i6941/super-amap/releases/tag/v0.23.16-code254-relay640)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
 
 [埃安 LX 改造笔记和排错经验](docs/aion-lx-engineering-notes.md)
+
+## 问题反馈指南（30 秒看懂）
+
+- **有 GitHub 账号**：👉 **[点这里一键填写反馈表单](https://github.com/i6941/super-amap/issues/new?template=bug_report.yml)**（不用自己排版，按提示填空并拖入手机拍的照片即可）。
+- **不会开新帖**：也可以直接到 **[置顶集中反馈帖](https://github.com/i6941/super-amap/issues)** 最底部像发评论一样回复。
+- **需要看版本号**：打开「超级高德 → 高级设置」页面顶部即可看到（如 code254 / code640）。
+- **发错图/漏信息也没关系**：手机直接拍一张 **仪表盘 / 中控屏幕** 传上来最有用；如果有条件，可在「高级设置 → 调试与诊断」里点一次保存诊断并附上。
 
 ## Release and diagnostics tooling
 
