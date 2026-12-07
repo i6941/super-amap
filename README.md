@@ -2,7 +2,7 @@
 
 **[下载主包和转接包（GitHub Releases）](https://github.com/i6941/super-amap/releases)**
 
-当前版本为 [v0.23.22 · 区间测速超速整条胶囊变红 · code260](https://github.com/i6941/super-amap/releases/tag/v0.23.22-code260)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
+当前版本为 [v0.23.23 · 全览进度条右移 & 区间限速蓝圈对齐主屏 · code261](https://github.com/i6941/super-amap/releases/tag/v0.23.23-code261)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
 
 [埃安 LX 改造笔记和排错经验](docs/aion-lx-engineering-notes.md)
 
