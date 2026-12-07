@@ -2,7 +2,7 @@
 
 **[下载主包和转接包（GitHub Releases）](https://github.com/i6941/super-amap/releases)**
 
-当前版本为 [v0.23.25 · 市区路口 crossType=5 放行 & 语音 10031 保护 & 动态续航停车冻结 · code263](https://github.com/i6941/super-amap/releases/tag/v0.23.25-code263)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
+当前版本为 [v0.23.26 · 一键上报直连 Cloudflare 建 Issue + 失败二维码兜底 · code264](https://github.com/i6941/super-amap/releases/tag/v0.23.26-code264)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
 
 [埃安 LX 改造笔记和排错经验](docs/aion-lx-engineering-notes.md)
 
