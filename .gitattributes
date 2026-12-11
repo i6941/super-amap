@@ -1,0 +1,2 @@
+updates/**/*.sig -text
+updates/**/*.json text eol=lf
