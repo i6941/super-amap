@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"2a02d77de18c6408fd331004505a129e3f7fff212edeb47e26adae81017e7f71","summary":"LX 转接包新增右桌面宠物实验。复用右屏地图接管开关，默认关闭，绘制异常时尝试恢复原厂地图。模拟器已验首帧、重挂和失败回退，实车待验。","versionCode":651}
