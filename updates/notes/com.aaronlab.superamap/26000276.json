@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"736f84cd5283f24ad8d60d7124644ab3c90a8b4e62d0b33fb7758c4de77b44e5","summary":"修复飞屏初始化使用旧包名导致角标和动态续航不显示。","versionCode":26000276}
