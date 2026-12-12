@@ -31,13 +31,17 @@ public final class UpdateVerifier {
         size = data.getLong("size");
         url = new URI(data.getString("url"));
         if (data.length() != 7 || data.getInt("schema") != 1
-                || !packageName.matches("[a-zA-Z]\\w*(\\.[a-zA-Z]\\w*)+")
+                || !isValidPackageName(packageName)
                 || !sha256.matches("[a-f0-9]{64}") || !certificateSha256.matches("[a-f0-9]{64}")
                 || versionCode <= 0 || size <= 0 || size > MAX_APK
                 || !"https".equals(url.getScheme()) || url.getHost() == null
                 || url.getUserInfo() != null || url.getFragment() != null) {
             throw new IllegalArgumentException("Invalid update fields");
         }
+    }
+
+    static boolean isValidPackageName(String name) {
+        return name.matches("[a-zA-Z]\\w*(\\.[a-zA-Z]\\w*)+");
     }
 
     public static UpdateVerifier verifyManifest(byte[] payload, byte[] signature, byte[] publicKey,

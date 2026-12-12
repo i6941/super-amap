@@ -53,8 +53,9 @@ public final class UpdateApkProvider extends ContentProvider {
         if (!AUTHORITY.equals(uri.getAuthority()) || path.size() != 2
                 || !path.get(1).matches("[1-9][0-9]{0,9}")) return null;
         String name = path.get(0);
-        if (!GithubUpdates.MAIN.equals(name) && !GithubUpdates.RELAY.equals(name)) return null;
-        return new File(GithubUpdates.directory(context, name), "update-" + path.get(1) + ".apk");
+        if (!UpdateVerifier.isValidPackageName(name)) return null;
+        File apk = new File(GithubUpdates.directory(context, name), "update-" + path.get(1) + ".apk");
+        return apk.isFile() ? apk : null;
     }
 
     @Override public Uri insert(Uri uri, ContentValues values) { throw new UnsupportedOperationException(); }

@@ -104,7 +104,7 @@ final class GithubUpdates {
     }
 
     static File directory(Context context, String name) {
-        if (!MAIN.equals(name) && !RELAY.equals(name)) throw new IllegalArgumentException("Unknown update target");
+        if (!UpdateVerifier.isValidPackageName(name)) throw new IllegalArgumentException("Invalid update target");
         return new File(new File(context.getCacheDir(), "verified-updates"), name);
     }
 
