@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"16c8ca767e6478ddc88c1ba2a761166977e2a16819a7795a05003a3bda482a12","summary":"新增语音测试工具的 OTA 安装支持。转接包独立验证签名目录和 APK，保留自动 360 时序诊断。","versionCode":654}
