@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"b66df72003d3ceecf8729a22e8193caae8fddf72afe289038e2f2e1a1baf35b8","summary":"新增飞屏路口、区间测速和到达提示的脱敏诊断，沿用现有上报开关与离线补传。转接包沿用 code652。","versionCode":26000283}
