@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"15809ac6f1fb3af18d9c1801fafda5048a35a5928926cfab7b309dc0daa06205","summary":"LX 转接包新增自动 360 脱敏诊断。记录请求前、接受时及约 1 秒、3 秒后的原厂状态，便于区分冷车与热车表现。仅加观察，自动弹出逻辑未改。","versionCode":652}
