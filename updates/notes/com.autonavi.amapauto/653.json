@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"dbf294cc1a6e1206e0f441c1ad75309228d2344de28516d38853a5cad476e81a","summary":"LX 转接包补齐自动 360 脱敏时序，记录 CarInfo 就绪、首次 D、等待结果和请求后 9 秒内的原厂状态。自动弹出和关闭条件保持原样。","versionCode":653}
