@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"6f4552eeec2b0e41b5a1ab3f65c7d7618b437163e07dc23358b25e28b9799a16","summary":"新增埃安 LX 能源诊断，原厂 CarInfo 只读采样，支持离线补传。用于比较不同车机版本的候选数据。","versionCode":655}
