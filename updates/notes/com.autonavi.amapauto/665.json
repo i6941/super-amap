@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"1dbde32aeba8c81f25061dce761500a2afbf64614e5ad6969cba1b2a8a95fc18","summary":"修复语音扩展验签导致转接进程退出及更新中断。旧版在线升级若中断，请手动覆盖 LX 665。","versionCode":665}
