@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"b0c6a50e45f742c90325123202ff5b5699639fcaa07d8591d726096c5d836fca","summary":"修复右屏桌面改选后画面不变，地图服务未连通或长期没有首帧时回退原厂。新版地图仍为实验功能。","versionCode":667}
