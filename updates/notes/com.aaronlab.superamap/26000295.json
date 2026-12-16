@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"cb58c326c1769fa113f28a2446ef727cd8298b2617990d89670264b1bbf02aae","summary":"恢复详细行程记录开关，默认开启，修复旧显示开关影响记录的问题。保留主动关闭的记录和上报设置。","versionCode":26000295}
