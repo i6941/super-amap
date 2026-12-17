@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"bfdb5fa07464296c93abd244cbd6d7b46d9c94aa8ae4c6c50721f7967167fe0a","summary":"新增主包与转接包版本活跃统计，使用随机安装编号，独立保存 30 天，可在主包诊断上报中关闭。","versionCode":26000299}
