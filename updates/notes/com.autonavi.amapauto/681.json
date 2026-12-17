@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"5d42bd8c0338c38e4a10858a40c1c64db14f0ae2c351dd1f11fd72b7bcfe5e77","summary":"车辆服务超时自动重连，独立采集心跳、探针覆盖和补传队列状态。","versionCode":681}
