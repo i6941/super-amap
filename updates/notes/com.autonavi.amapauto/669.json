@@ -1,1 +1,1 @@
-{"package":"com.autonavi.amapauto","sha256":"6ca402b62f0952296863941295d648450702704ccb7e9b286e5cd14347e78224","summary":"转接包诊断队列扩容，恢复写完未发送的记录。开启诊断时与主包 296 快速反馈关联，便于核对桌面地图与 360。","versionCode":669}
+{"package":"com.autonavi.amapauto","sha256":"6ca402b62f0952296863941295d648450702704ccb7e9b286e5cd14347e78224","summary":"本次沿用 LX 669，已安装无需重复升级。手机反馈需更新超级高德主包至 297。","versionCode":669}
