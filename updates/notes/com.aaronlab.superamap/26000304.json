@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"c032ddc0621f8aa685045e33520f5ee28c47addd48ec8dac21dff4e4bf4488b0","summary":"新版桌面地图增加高德外屏注册检查和有限重试，排除顶栏和指南针造成的空底图误判。保留黑屏和超时回退。实车待验证。","versionCode":26000304}
