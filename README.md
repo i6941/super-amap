@@ -2,7 +2,7 @@
 
 **[下载主包和转接包（GitHub Releases）](https://github.com/i6941/super-amap/releases)**
 
-当前版本为 [v0.24.22 · 主包 299 / LX 673](https://github.com/i6941/super-amap/releases/tag/v0.24.22)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
+当前版本为 [v0.24.23 · 主包 300 / LX 674](https://github.com/i6941/super-amap/releases/tag/v0.24.23)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
 
 [埃安 LX 改造笔记和排错经验](docs/aion-lx-engineering-notes.md)
 
