@@ -2,11 +2,13 @@
 
 **[下载主包和转接包（GitHub Releases）](https://github.com/i6941/super-amap/releases)**
 
-当前版本为 [v0.24.11 · 主包 293 / LX 666](https://github.com/i6941/super-amap/releases/tag/v0.24.11)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
+当前版本为 [v0.24.19 · 主包 298 / LX 670](https://github.com/i6941/super-amap/releases/tag/v0.24.19)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
 
 [埃安 LX 改造笔记和排错经验](docs/aion-lx-engineering-notes.md)
 
 ## 问题反馈指南（30 秒看懂）
+
+[手机私下反馈](https://amap.mantadesk.app/feedback/) · [Android 手机下载](https://amap.mantadesk.app/feedback.apk) · [项目主页](https://amap.mantadesk.app/)。iPhone 请先用 Safari 添加到主屏幕。首次使用在车机「高级设置 → 手机反馈」生成配对码。
 
 - **有 GitHub 账号**：👉 **[点这里一键填写反馈表单](https://github.com/i6941/super-amap/issues/new?template=bug_report.yml)**（不用自己排版，按提示填空并拖入手机拍的照片即可）。
 - **不会开新帖**：也可以直接到 **[置顶集中反馈帖](https://github.com/i6941/super-amap/issues)** 最底部像发评论一样回复。
