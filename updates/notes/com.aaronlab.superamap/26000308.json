@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"aa4e202a556b8ba143c4801af71b1869be95cdc32a75a50a716717ae91994e04","summary":"飞屏路口镜像失败时有条件重试一次，增加沿途服务区充电数据匹配诊断。已装 LX 684 只需升级主包。","versionCode":26000308}
