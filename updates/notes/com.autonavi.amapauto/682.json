@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"abd1f8858bb37d78084cb92fc0c3ff8d43065d41bdc512983e16fdb65ddf6025","summary":"自动 360 优先检查，缩短首次连接等待。升级防重，D 挡读到非零车速或迟到时跳过。增加启动耗时诊断，实车出图待验证。","versionCode":682}
