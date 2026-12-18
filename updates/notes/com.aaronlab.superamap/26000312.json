@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"3b9e87c0203861516b9bc769ccb330ec84c8805928d12127a7146843cc330276","summary":"新增服务区充电子项分类诊断，防止同名服务区跨方向误用旧缓存。未启用自动搜索。已装 LX 686 只需升级主包。","versionCode":26000312}
