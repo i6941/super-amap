@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"c8ff65910ea0c33e36102fa8fe2cb4bcd9cff7577e259b9f206ac076950d09b8","summary":"挂挡启动且停放不限时，停车挂 P 后再挂 D 可再次触发 360。优化升级后漏弹，自动关闭请求延至 15 秒，原厂可能提前退出。主包 308 不变。","versionCode":685}
