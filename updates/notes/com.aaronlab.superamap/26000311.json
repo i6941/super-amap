@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"90731b6fecd5269c1fffa86e95fbf8768e8faa619457ddc84b5f2c62ffb70bba","summary":"新增服务区引导和充电字段诊断，不自动打开搜索，不显示未经确认的余桩。已装 LX 686 只需升级主包。","versionCode":26000311}
