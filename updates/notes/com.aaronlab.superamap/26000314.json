@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"5f80bc2959f846d0ffc8374d5f564acb213d79efd99e9e1112be2847e8e999c3","summary":"修复算路较慢时飞屏可能丢失导航卡片和服务区的问题。仅在自动检查提前判停后尝试恢复一次。已装 LX 686 只需升级主包。","versionCode":26000314}
