@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"84a31f3021dfe63ee921a216f1df892fc1689e09b2ef9ea5eb0c2adc42f215c4","summary":"修复行程记录依赖显示开关及中断后无法恢复的问题，补充续航采样诊断。已装 LX 685 只需升级主包。","versionCode":26000309}
