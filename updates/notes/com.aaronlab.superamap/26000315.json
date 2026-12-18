@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"f1038803c018dc0fd05d9ee4940addc018b762a50d14d89244aab070827def96","summary":"主屏普通岔路图已显示但飞屏绘制失败时，尝试在飞屏补显同一张图。仅支持已核对的主屏前台布局，退后台或路口结束即清除。已装 LX 686 只需更新主包。","versionCode":26000315}
