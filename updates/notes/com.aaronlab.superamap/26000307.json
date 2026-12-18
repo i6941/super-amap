@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"f1d3337cf392808069b097132b99351772bd9df5c97563c6dba12ee129308949","summary":"进一步定位飞屏路口漏图，检查高德已有服务区回包能否提供空闲桩数。不主动搜索，已装 LX 684 只需升级主包。","versionCode":26000307}
