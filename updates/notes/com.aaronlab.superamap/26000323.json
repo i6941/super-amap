@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"0e0656f03e708597ff6e84ea57a65e1822f71be95d8368f3b12abd30ce6a2da4","summary":"修复部分普通岔路回调漏接，收到原生失败后立即检查主屏完整图，优化飞屏首图。请驻车升级主包 323，已装 LX 692 无需重装。","versionCode":26000323}
