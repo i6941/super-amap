@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"363a18727b20a35b9ed6a0cd5d3620e987d9c8ef7e5bd9a3e3d3245298c22379","summary":"右屏拒绝失效画布，避免过期预览移除当前地图。区分预览与桌面出图。配合 LX 691 使用。","versionCode":26000320}
