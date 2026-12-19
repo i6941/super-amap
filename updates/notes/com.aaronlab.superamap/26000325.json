@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"49f813d4e3281c0500156fa78d0ab6c5e3e458da857089d2f190cc5fd8f1180a","summary":"包含 324 的普通岔路原生绘制修复。避免不同架构的运行时探测中断飞屏后台路口更新。模拟器已验证，实车待验。请驻车升级主包 325，已装 LX 692 无需重装。","versionCode":26000325}
