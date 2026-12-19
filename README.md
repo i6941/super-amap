@@ -1,23 +1,60 @@
 # 超级高德 · 广汽埃安 LX
 
-**[下载主包和转接包（GitHub Releases）](https://github.com/i6941/super-amap/releases)**
+[下载 v0.24.45](https://github.com/i6941/super-amap/releases/tag/v0.24.45) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/) · [改造笔记](https://github.com/i6941/super-amap/blob/main/docs/aion-lx-engineering-notes.md)
 
-当前版本为 [v0.24.44 · 主包 315 / LX 686](https://github.com/i6941/super-amap/releases/tag/v0.24.44)。车机可从「超级高德 → 高级设置 → 系统与更新 → 在线更新」手动确认安装。
+这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
 
-[埃安 LX 改造笔记和排错经验](docs/aion-lx-engineering-notes.md)
+**已经安装 LX 686 的车友，本次只需更新主包 316。** 驻车后打开「超级高德 → 高级设置 → 系统与更新 → 在线更新」。页面顶部可核对两个版本号。检查更新和安装分开，下载完成后按提示确认。
 
-## 问题反馈指南（30 秒看懂）
+## 第一次装，选哪个包？
 
-[手机私下反馈](https://amap.mantadesk.app/feedback/) · [Android 手机下载](https://amap.mantadesk.app/feedback.apk) · [项目主页](https://amap.mantadesk.app/)。iPhone 请先用 Safari 添加到主屏幕。首次使用在车机「高级设置 → 手机反馈」生成配对码。
+| 文件 | 装在哪里 | 用途 |
+| --- | --- | --- |
+| [超级高德 316](https://github.com/i6941/super-amap/releases/download/v0.24.45/super-amap-code26000316.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000316 |
+| [LX 转接包 686](https://github.com/i6941/super-amap/releases/download/v0.24.45/aion-lx-amap-relay-code686.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
+| [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.45/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
+| [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.45/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
 
-- **有 GitHub 账号**：👉 **[点这里一键填写反馈表单](https://github.com/i6941/super-amap/issues/new?template=bug_report.yml)**（不用自己排版，按提示填空并拖入手机拍的照片即可）。
-- **不会开新帖**：也可以直接到 **[置顶集中反馈帖](https://github.com/i6941/super-amap/issues)** 最底部像发评论一样回复。
-- **需要看版本号**：打开「超级高德 → 高级设置」页面顶部即可看到（如 code254 / code640）。
-- **发错图/漏信息也没关系**：手机直接拍一张 **仪表盘 / 中控屏幕** 传上来最有用；如果有条件，可在「高级设置 → 调试与诊断」里点一次保存诊断并附上。
+首次安装需手动完成。转接包涉及原车导航入口，先确认本车系统允许覆盖且有恢复途径。若出现签名不匹配或安装失败，请保留原车应用和数据，记下提示再反馈。一次只更新一个包，等高德重新打开后回到设置核对版本。
 
-## Release and diagnostics tooling
+## 上车能用什么
 
-This directory contains the project's release manifest tooling, diagnostic receiver and Android client components. The repository can be used without OEM assets or any collected vehicle data.
+| 场景 | 使用方法和限制 |
+| --- | --- |
+| 仪表导航 | 显示转向、车道、到达时间、路况和高速提示。仪表左侧有常驻车辆信息时，可在高级设置调避让。原车仪表是否隐藏胎压由车辆侧决定 |
+| 路口放大 | 优先用原生路口图。自 315 起，主屏在前台且布局符合条件、仪表矢量图绘制失败时，尝试补显主屏的普通岔路图。并非每个路口都有图 |
+| 服务区充电 | 316 新增。登录车机高德、联网并有有效定位后，导航中按本方向第一服务区匹配充电子站。无需打开搜索页。读法见下方 |
+| 动态续航 | 主屏和仪表可分别设置。读数受近期有效行程、车况和驾驶习惯影响，不能据此判断实际电池容量 |
+| 右屏桌面 | 可选择桌面宠物、原车地图或新版地图。新版地图仍在测试，出现黑屏可先切回宠物或原车地图 |
+| 自动 360 | 可选关闭、上电或挂挡触发。调用原车界面，冷车可能延迟或黑屏。驻车后可在设置反馈上一次画面 |
+| 车辆联动 | 多驾驶员、座椅和空调联动属于实验功能，依赖车辆配置。按需开启，先驻车核实实际动作 |
+
+### 怎么看充电数字
+
+「理想3/3 国网3/6」表示两站各自的空闲数和总数。默认显示快充，慢充单独标「慢」。三站时会压缩为「理」「蔚」「国」等简称。空间不足时优先展示有空位的快充，末尾的 +N 是另外有读数的站数。数字不会跨品牌相加。
+
+「共8」只知道总数。「0/8」表示本次数据明确返回零空闲。没有数字时，可能是账号尚未同步、距离较远、方向无法确认或运营商没有返回有效数据。缺失的站不计入 +N。
+
+查询使用高德车机原生附近充电站服务，按当前位置查询，最多每分钟发起一次。空闲数据超过 75 秒不再展示，可能回到总数。只展示能与当前路线对应的站点，经过服务区、切换路线或会话过期后需重新匹配。到站时以现场为准。
+
+## 遇到问题怎么反馈
+
+1. 驻车后打开「高级设置 → 手机反馈」，首次按页面提示配对。iPhone 可在 Safari 中把网页添加到主屏幕。
+2. 写清大概时间、主包与转接包版本、刚做的操作和实际现象。例如「冷车挂 D 后约 5 秒，360 有按钮但画面全黑」。拍照前注意遮挡地址、车牌和账号。
+3. 也可使用 [GitHub 公开反馈](https://github.com/i6941/super-amap/issues/new?template=bug_report.yml)。公开页面请勿上传含个人信息的日志、照片或配对码。
+
+高级设置里可以分别管理详细行程记录、主包诊断和转接包诊断。行程记录和主包诊断同时开启时会上传续航估算依据及有效行程汇总。转接包诊断涉及桌面、360、车辆配置和能源数据。版本活跃统计使用本机随机编号。关闭诊断后，充电卡片仍可在本机匹配，查询附近充电站仍需联网。
+
+## 特别致谢
+
+- **金牌测试车友「树叶」**，谢谢你一版接一版地跑实车，把仪表和中控拍在同一画面里。普通岔路主屏有图、仪表却没图，区间测速时有时无，360 弹出却黑屏，这些细节都帮我们找到了复测方向。也谢谢你在修完后再跑一趟。
+- **车友「我要去钓蟹」**，感谢你分享早期改装包和修改经验。超级高德最初的适配参考了你的版本，许多修改方法也从中学来。感谢你为后续的 LX 适配打下基础。
+
+## 开发与验证
+
+[改造笔记](docs/aion-lx-engineering-notes.md) · [更新日志](CHANGELOG.md) · [历史构建报告](releases/code168.json)
+
+公开仓库包含更新工具、诊断示例和部分客户端代码。早期报告用于追溯历史，当前安装包以上方链接为准。车机诊断与公开 Issue 分开处理。
 
 ## Local verification
 
@@ -25,45 +62,7 @@ Python 3.11 or later is required. Install `requirements.txt`, then run `python -
 
 `release_manifest.py` generates and verifies detached RSA-SHA256 release metadata. It needs the Android SDK's `apksigner.jar`. The release URL must use HTTPS. The verifier checks the signature on the manifest, SHA-256 and size of the APK, package name, current and offered version codes, and the APK signing identity on Android API 27. Back up the APK signing key and the release metadata key independently. An already distributed key or its passphrase does not belong in Git history.
 
-## Online updates
 
-The code168 release adds a **超级高德更新** launcher entry. It checks Super Amap and the installed LX relay independently. A stock Amap installation is skipped because the relay check requires the relay settings component. A download starts only on request, and Android's package installer asks for confirmation.
+### 在线更新文件
 
-The client reads a signed JSON manifest and its detached signature from `updates/` on the `main` branch:
-
-| Package | Manifest | Signature |
-| --- | --- | --- |
-| Super Amap | `com.aaronlab.superamap.json` | `com.aaronlab.superamap.sig` |
-| LX relay | `com.autonavi.amapauto.json` | `com.autonavi.amapauto.sig` |
-
-Checks prefer GitHub Raw and fall back to GHFast (`ghfast.top`) and GHproxy (`ghproxy.net`). The update screen shows which route supplied the manifest. The signed manifest binds the package, version, APK signing certificate, size and SHA-256 to an HTTPS asset URL in this repository. APK downloads use the GitHub Release asset and retry through the same providers.
-
-The manifest signing key is an RSA-3072 key kept outside this repository. Never commit the private key or its passphrase. Keep an independent backup: losing it means a new APK must embed a new public key, and users must install that build manually once.
-
-The diagnostic receiver listens on loopback. Pair each device with a unique bearer and configure only its SHA-256 digest in the receiver registry. Use a private TLS ingress with an upload limit and rate limiting. A successful response acknowledges a batch only after the SQLite transaction commits. The uploader retains batches after interruptions and the receiver deduplicates retries. The receiver accepts only junction diagnostic rows. It does not accept arbitrary logcat, GPS data or screenshots.
-
-This public GitHub repository contains tooling and synthetic tests. Vehicle diagnostics are sent only to a separately configured, authenticated HTTPS receiver. An authorized release asset or a legally suitable test APK can be supplied separately for an update integration run.
-
-## GAC AION LX release
-
-The release targets the GAC AION LX (广汽埃安 LX). Install the
-[Super Amap APK](https://github.com/i6941/super-amap/releases/download/v0.20.4-code168/super-amap-code26000168.apk)
-first. Its application ID is `com.aaronlab.superamap` (versionCode `26000168`).
-Install the optional
-[head-unit relay APK](https://github.com/i6941/super-amap/releases/download/v0.20.4-code168/aion-lx-amap-relay-code573.apk)
-to route the factory desktop navigation entries and voice commands to Super
-Amap. See the [release notes](https://github.com/i6941/super-amap/releases/tag/v0.20.4-code168)
-for the prerequisites for updating the factory navigation app.
-
-The first code168 installation is manual. After that, open
-**超级高德更新** on the head unit to check both packages online and confirm the
-system installer. A parked check on the AION LX downloaded and verified code168
-through the in-app entry; the head unit now runs code168 and the update screen
-reports both packages up-to-date. The vehicle owner confirmed testing on a GAC
-AION LX head unit. The APK signatures were verified at Android API 27. The
-code573 relay targets the release application ID and passed offline checks.
-
-[Build report](releases/code168.json) and
-[application ID build script](tools/build_release_identity.py). The script
-requires the project build helpers and the exact code153 baseline APK, which
-the source tree does not bundle.
+主包与 LX 转接包独立读取 `updates/` 下各自的 JSON 清单和分离签名。扩展工具使用 `extensions.json`，版本摘要在 `updates/notes/`。发布时同步核对版本、文件大小、SHA-256 和安装包签名。
