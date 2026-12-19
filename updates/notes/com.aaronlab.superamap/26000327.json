@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"ffe14ba506b044cbf7daa083039f7b517ca229a3abeaf872c2eeb40203af7918","summary":"高级设置首页首屏优先显示，本地版本先回读，其他页面按需构建。冷启动长休眠后座椅联动使用双时钟确认，短停和缺少休眠数据不误触发。","versionCode":26000327}

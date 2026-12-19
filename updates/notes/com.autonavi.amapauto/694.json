@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"b032d35c034fb01aa80843595ec3eea54d3a8d216e1a5536b261e4cbcfefda49","summary":"长休眠后首次读到 OFF/ACC 时，座椅停放时间使用休眠前最后活跃时刻，需墙钟与系统休眠计时同时达到门槛。360 和驾驶员会话判定保持不变。","versionCode":694}
