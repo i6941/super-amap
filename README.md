@@ -1,19 +1,19 @@
 # 超级高德 · 广汽埃安 LX
 
-[下载 v0.24.54](https://github.com/i6941/super-amap/releases/tag/v0.24.54) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/) · [改造笔记](https://github.com/i6941/super-amap/blob/main/docs/aion-lx-engineering-notes.md)
+[下载 v0.24.55](https://github.com/i6941/super-amap/releases/tag/v0.24.55) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/) · [改造笔记](https://github.com/i6941/super-amap/blob/main/docs/aion-lx-engineering-notes.md)
 
 这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
 
-请驻车后在「高级设置 → 系统与更新 → 在线更新」升级主包至 323。已安装 LX 692 的车友无需重装转接包。语音测试 11、手机反馈 2 保持不变。
+请驻车后在「高级设置 → 系统与更新 → 在线更新」升级主包至 324。已安装 LX 692 的车友无需重装转接包。语音测试 11、手机反馈 2 保持不变。
 
 ## 第一次装，选哪个包？
 
 | 文件 | 装在哪里 | 用途 |
 | --- | --- | --- |
-| [超级高德 323](https://github.com/i6941/super-amap/releases/download/v0.24.54/super-amap-code26000323.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000323 |
-| [LX 转接包 692](https://github.com/i6941/super-amap/releases/download/v0.24.54/aion-lx-amap-relay-code692.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
-| [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.54/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
-| [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.54/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
+| [超级高德 324](https://github.com/i6941/super-amap/releases/download/v0.24.55/super-amap-code26000324.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000324 |
+| [LX 转接包 692](https://github.com/i6941/super-amap/releases/download/v0.24.55/aion-lx-amap-relay-code692.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
+| [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.55/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
+| [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.55/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
 
 首次安装需手动完成。转接包涉及原车导航入口，先确认本车系统允许覆盖且有恢复途径。若出现签名不匹配或安装失败，请保留原车应用和数据，记下提示再反馈。一次只更新一个包，等高德重新打开后回到设置核对版本。
 
@@ -22,7 +22,7 @@
 | 场景 | 使用方法和限制 |
 | --- | --- |
 | 仪表导航 | 显示转向、车道、到达时间、路况和高速提示。仪表左侧有常驻车辆信息时，可在高级设置调避让。原车仪表是否隐藏胎压由车辆侧决定 |
-| 路口放大 | 优先用原生路口图。自 315 起，主屏在前台且布局符合条件、仪表矢量图绘制失败时，尝试补显主屏的普通岔路图。317 起补图在导航卡下方，补图期间暂时隐藏服务区和收费站，退图后恢复。并非每个路口都有图 |
+| 路口放大 | 324 起提前加载仪表矢量样式，收到数据后优先在飞屏原生绘制。主屏在前台且布局符合条件、仪表矢量图绘制失败时，尝试补显主屏的普通岔路图。317 起补图在导航卡下方，补图期间暂时隐藏服务区和收费站，退图后恢复。并非每个路口都有图 |
 | 服务区充电 | 316 新增。登录车机高德、联网并有有效定位后，导航中按本方向第一服务区匹配充电子站。无需打开搜索页。读法见下方 |
 | 动态续航 | 主屏和仪表可分别设置。读数受近期有效行程、车况和驾驶习惯影响，不能据此判断实际电池容量 |
 | 右屏桌面 | 可选择桌面宠物、原车地图或新版地图。新版地图仍在测试，出现黑屏可先切回宠物或原车地图 |

@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"f55e6852e46daff355c69a470beb3964cc3a902a07670c1cc987a69c425ff030","summary":"修复部分普通岔路飞屏缺少矢量样式的问题，优先由仪表原生绘制。保留失败补图。已在模拟器验证，实车待验。请驻车升级主包 324，已装 LX 692 无需重装。","versionCode":26000324}
