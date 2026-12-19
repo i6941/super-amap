@@ -1,1 +1,1 @@
-{"package":"com.autonavi.amapauto","sha256":"fc7db1947933b676c7ec93f05200d5d0f69dbd300eecef359835284b6a40b00e","summary":"修复右屏新版地图在桌面重建时可能保留旧画面、漏接新画面的问题，避免旧通知误关新画面。模拟器已验证画布切换，LX 实车待验。请驻车升级转接包到 693，已装主包 325 无需重装。","versionCode":693}
+{"package":"com.autonavi.amapauto","sha256":"fc7db1947933b676c7ec93f05200d5d0f69dbd300eecef359835284b6a40b00e","summary":"修复右屏新版地图在桌面重建时可能保留旧画面、漏接新画面的问题，避免旧通知误关新画面。模拟器已验证画布切换，LX 实车待验。建议搭配主包 326，已装 LX 693 无需重装。","versionCode":693}

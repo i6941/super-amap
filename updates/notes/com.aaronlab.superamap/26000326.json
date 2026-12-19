@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"7947e6f5ac4af598a4cc3c9d85b342b1fdc0b0c335039b9fff78dfb81bee68fa","summary":"修复主包仍在运行、桌面服务重连后新版地图预览黑屏的问题。搭配 LX 693，已装转接包 693 无需重装。模拟桌面已验证，原厂桌面待实车验证。","versionCode":26000326}
