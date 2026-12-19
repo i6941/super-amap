@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"83382b00aa23f07cdacb2230ab43476a8d948d39da37f42c57e26542b29edb07","summary":"自动 360 从固定 15 秒改为默认 10 秒。配合主包 318 可拖动设置 1～15 秒，下次自动打开时生效。手动打开不计时。","versionCode":689}
