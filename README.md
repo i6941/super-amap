@@ -1,6 +1,6 @@
 # 超级高德 · 广汽埃安 LX
 
-[下载 v0.24.49](https://github.com/i6941/super-amap/releases/tag/v0.24.49) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/) · [改造笔记](https://github.com/i6941/super-amap/blob/main/docs/aion-lx-engineering-notes.md)
+[下载 v0.24.50](https://github.com/i6941/super-amap/releases/tag/v0.24.50) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/) · [改造笔记](https://github.com/i6941/super-amap/blob/main/docs/aion-lx-engineering-notes.md)
 
 这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
 
@@ -10,10 +10,10 @@
 
 | 文件 | 装在哪里 | 用途 |
 | --- | --- | --- |
-| [超级高德 318](https://github.com/i6941/super-amap/releases/download/v0.24.49/super-amap-code26000318.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000318 |
-| [LX 转接包 689](https://github.com/i6941/super-amap/releases/download/v0.24.49/aion-lx-amap-relay-code689.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
-| [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.49/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
-| [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.49/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
+| [超级高德 319](https://github.com/i6941/super-amap/releases/download/v0.24.50/super-amap-code26000319.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000319 |
+| [LX 转接包 690](https://github.com/i6941/super-amap/releases/download/v0.24.50/aion-lx-amap-relay-code690.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
+| [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.50/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
+| [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.50/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
 
 首次安装需手动完成。转接包涉及原车导航入口，先确认本车系统允许覆盖且有恢复途径。若出现签名不匹配或安装失败，请保留原车应用和数据，记下提示再反馈。一次只更新一个包，等高德重新打开后回到设置核对版本。
 
@@ -43,7 +43,7 @@
 2. 写清大概时间、主包与转接包版本、刚做的操作和实际现象。例如「冷车挂 D 后约 5 秒，360 有按钮但画面全黑」。拍照前注意遮挡地址、车牌和账号。
 3. 也可使用 [GitHub 公开反馈](https://github.com/i6941/super-amap/issues/new?template=bug_report.yml)。公开页面请勿上传含个人信息的日志、照片或配对码。
 
-高级设置里可以分别管理详细行程记录、主包诊断和转接包诊断。行程记录和主包诊断同时开启时会上传续航估算依据及有效行程汇总。转接包诊断涉及桌面、360、车辆配置和能源数据。版本活跃统计使用本机随机编号。关闭诊断后，充电卡片仍可在本机匹配，查询附近充电站仍需联网。
+高级设置里可以分别管理详细行程记录、主包诊断和转接包诊断。行程记录和主包诊断同时开启时会上传续航估算依据及有效行程汇总。转接包诊断涉及桌面、360、车辆配置和能源数据。双包诊断共用随机编号关联多次启动，不含 VIN，清除转接包数据后编号会更换。版本活跃统计另用本机随机编号。关闭诊断后，充电卡片仍可在本机匹配，查询附近充电站仍需联网。
 
 ## 特别致谢
 

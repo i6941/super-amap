@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"57dcf462170ac2f246a3c4ebd06457389c93921b0d1689f947535ceb9496e724","summary":"为双包诊断提供共用的随机编号，跨升级和重启关联，不含 VIN。请同时升级主包至 319。","versionCode":690}

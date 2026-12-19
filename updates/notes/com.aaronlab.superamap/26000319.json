@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"618cb2e0d487894b176aa72e27be3b945fe92036d4c62f886d89c0ba7fbca7b7","summary":"飞屏修正部分区间测速漏显、收费站后第二行服务区充电桩漏匹配，普通岔路短暂丢帧重试。双包诊断用随机编号关联多次启动。","versionCode":26000319}
