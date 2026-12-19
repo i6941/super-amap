@@ -1,1 +1,1 @@
-{"package":"com.autonavi.amapauto","sha256":"ef7a2684689a1b2e26e8bcce543b0278ae47d1c7b05d8f0769c5fa41ee035a05","summary":"修正重复连接对桌面预览的干扰。座椅诊断增加停放时间估算与门槛，保持原有自动化条件。","versionCode":691}
+{"package":"com.autonavi.amapauto","sha256":"ef7a2684689a1b2e26e8bcce543b0278ae47d1c7b05d8f0769c5fa41ee035a05","summary":"延用 LX 691，已安装无需重装。保留桌面预览保护与座椅诊断。","versionCode":691}

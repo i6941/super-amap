@@ -1,19 +1,19 @@
 # 超级高德 · 广汽埃安 LX
 
-[下载 v0.24.51](https://github.com/i6941/super-amap/releases/tag/v0.24.51) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/) · [改造笔记](https://github.com/i6941/super-amap/blob/main/docs/aion-lx-engineering-notes.md)
+[下载 v0.24.52](https://github.com/i6941/super-amap/releases/tag/v0.24.52) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/) · [改造笔记](https://github.com/i6941/super-amap/blob/main/docs/aion-lx-engineering-notes.md)
 
 这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
 
-请驻车后在「高级设置 → 系统与更新 → 在线更新」分别升级主包和 LX 转接包。语音测试 11、手机反馈 2 无需重装。
+请驻车后在「高级设置 → 系统与更新 → 在线更新」升级主包至 321。已安装 LX 691 的车友不用重复安装。语音测试 11、手机反馈 2 保持不变。
 
 ## 第一次装，选哪个包？
 
 | 文件 | 装在哪里 | 用途 |
 | --- | --- | --- |
-| [超级高德 320](https://github.com/i6941/super-amap/releases/download/v0.24.51/super-amap-code26000320.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000320 |
-| [LX 转接包 691](https://github.com/i6941/super-amap/releases/download/v0.24.51/aion-lx-amap-relay-code691.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
-| [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.51/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
-| [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.51/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
+| [超级高德 321](https://github.com/i6941/super-amap/releases/download/v0.24.52/super-amap-code26000321.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000321 |
+| [LX 转接包 691](https://github.com/i6941/super-amap/releases/download/v0.24.52/aion-lx-amap-relay-code691.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
+| [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.52/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
+| [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.52/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
 
 首次安装需手动完成。转接包涉及原车导航入口，先确认本车系统允许覆盖且有恢复途径。若出现签名不匹配或安装失败，请保留原车应用和数据，记下提示再反馈。一次只更新一个包，等高德重新打开后回到设置核对版本。
 
