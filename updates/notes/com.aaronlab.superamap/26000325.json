@@ -1,1 +1,1 @@
-{"package":"com.aaronlab.superamap","sha256":"49f813d4e3281c0500156fa78d0ab6c5e3e458da857089d2f190cc5fd8f1180a","summary":"包含 324 的普通岔路原生绘制修复。避免不同架构的运行时探测中断飞屏后台路口更新。模拟器已验证，实车待验。请驻车升级主包 325，已装 LX 692 无需重装。","versionCode":26000325}
+{"package":"com.aaronlab.superamap","sha256":"49f813d4e3281c0500156fa78d0ab6c5e3e458da857089d2f190cc5fd8f1180a","summary":"主包 325 包含普通岔路原生绘制和飞屏后台路口兼容修复。本次右屏修复在 LX 转接包 693，主包已是 325 的车友无需重装。","versionCode":26000325}
