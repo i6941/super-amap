@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"0f97bbefa0f48904704fec5b6da39925581ffc2b9bb598b9337f3b7a6a8a8ea4","summary":"修复诊断心跳缺少匿名安装标识，支持区分活跃安装和当前版本。","versionCode":26000328}
