@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"d04be6734ec27d4ac79ddadf6e260366ec788a4fb39a195b224903e5743a4674","summary":"只读车辆权限与服务通道诊断。转接包自动记录实际权限授予情况、CarInfo 与只读属性类可用性，并沿用断网补传队列。","versionCode":697}
