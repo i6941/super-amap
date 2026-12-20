@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"ed45a1f4f50354783528cfc5c7a4b08e7ae98b606b6f9a98353a7427a6449760","summary":"修复区间测速边界过滤；显示回调中的实际限速和平均速度，区间超速按平均速度变红，瞬时车速不参与区间判定。324 原生仪表补丁未改。","versionCode":26000330}
