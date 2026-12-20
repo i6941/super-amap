@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"ac51a73e05347bcc0233cb95ad8fcb4aae177711ddaa62f93300b1d8df71496d","summary":"v0.24.63：324 原生桥接默认关闭，保留 PixelCopy/ForkMirror 兜底。模拟器启动与离线回归通过，实车待验。","versionCode":26000331}
