@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"104f64d9eb5490bd34e0145e0e2d22ec062f99d329c97cb4d9336ac3fc47b4a6","summary":"v0.24.66：360 提前请求，视频状态继续诊断；主包默认关闭未保护的原生飞屏路径，保留 PixelCopy/ForkMirror 兜底。实车待验。","versionCode":26000333}

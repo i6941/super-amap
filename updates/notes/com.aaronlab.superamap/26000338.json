@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"6275d23644b62d1cffbd92c829f053e6fd01694d123ebb5f2fbd04e1590a01b1","summary":"修复高级设置首屏开关和右屏模式选中状态。飞屏红绿灯补充显示默认关闭。请驻车后逐个安装，并将 LX 转接包更新至 700，实车效果待验。","versionCode":26000338}
