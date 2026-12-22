@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"2bd9dc06fc34d0dee527816995aa07f8894a4fa1817530b3c0dc2d7b6d177f8e","summary":"修复部分 LX 主屏已有路口放大图、飞屏却无法补图的问题。保留内存与异常保护，图不完整时可能只显示方向或不补图。红绿灯补充显示仍默认关闭。驻车更新主包即可，LX 702 无需重装。实车待验。","versionCode":26000342}

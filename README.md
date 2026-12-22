@@ -1,17 +1,17 @@
 # 超级高德 · 广汽埃安 LX
 
-[下载 v0.24.73](https://github.com/i6941/super-amap/releases/tag/v0.24.73) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
+[下载 v0.24.74](https://github.com/i6941/super-amap/releases/tag/v0.24.74) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
 
 这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
 
-请驻车后在「高级设置 → 系统与更新 → 在线更新」更新主包到 341。LX 转接包仍为 702，已安装的无需重装。语音测试 11、手机反馈 2 保持不变。
+请驻车后在「高级设置 → 系统与更新 → 在线更新」更新主包到 342。LX 转接包仍为 702，已安装的无需重装。语音测试 11、手机反馈 2 保持不变。
 
 ## 第一次装，选哪个包？
 
 | 文件 | 装在哪里 | 用途 |
 | --- | --- | --- |
-| [超级高德 341](https://github.com/i6941/super-amap/releases/download/v0.24.73/super-amap-code26000341.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000341 |
-| [LX 转接包 702](https://github.com/i6941/super-amap/releases/download/v0.24.73/aion-lx-amap-relay-code702.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
+| [超级高德 342](https://github.com/i6941/super-amap/releases/download/v0.24.74/super-amap-code26000342.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000342 |
+| [LX 转接包 702](https://github.com/i6941/super-amap/releases/download/v0.24.74/aion-lx-amap-relay-code702.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
 | [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.59/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
 | [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.59/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
 
@@ -23,6 +23,7 @@
 | --- | --- |
 | 仪表导航 | 显示转向、车道、到达时间、路况和高速提示。仪表左侧有常驻车辆信息时，可在高级设置调避让。原车仪表是否隐藏胎压由车辆侧决定 |
 | 路口放大 | 岔路图显示在导航卡下方，必要时暂时隐藏服务区和收费站。缺图时，部分左前方和右前方路口可显示方向示意。简图不表示真实车道，距离以导航卡为准。内存紧张或补图出错时可能停止补图 |
+| 飞屏红绿灯 | 「飞屏红绿灯补充显示」默认关闭。需要时可驻车开启。只有高德提供有效灯态时才可能显示倒计时，通行请以现场信号灯为准 |
 | 服务区充电 | 316 新增。登录车机高德、联网并有有效定位后，导航中按本方向第一服务区匹配充电子站。无需打开搜索页。读法见下方 |
 | 动态续航 | 主屏和仪表可分别设置。读数受近期有效行程、车况和驾驶习惯影响，不能据此判断实际电池容量 |
 | 右屏桌面 | 可选择桌面宠物、原车地图或新版地图。新版地图仍在测试，出现黑屏可先切回宠物或原车地图 |
