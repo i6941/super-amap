@@ -1,17 +1,17 @@
 # 超级高德 · 广汽埃安 LX
 
-[下载 v0.24.70](https://github.com/i6941/super-amap/releases/tag/v0.24.70) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
+[下载 v0.24.71](https://github.com/i6941/super-amap/releases/tag/v0.24.71) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
 
 这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
 
-请驻车后在「高级设置 → 系统与更新 → 在线更新」分别升级主包到 338 和 LX 转接包到 700。语音测试 11、手机反馈 2 保持不变。
+请驻车后在「高级设置 → 系统与更新 → 在线更新」分别升级主包到 339 和 LX 转接包到 701。语音测试 11、手机反馈 2 保持不变。
 
 ## 第一次装，选哪个包？
 
 | 文件 | 装在哪里 | 用途 |
 | --- | --- | --- |
-| [超级高德 338](https://github.com/i6941/super-amap/releases/download/v0.24.70/super-amap-code26000338.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000338 |
-| [LX 转接包 700](https://github.com/i6941/super-amap/releases/download/v0.24.70/aion-lx-amap-relay-code700.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
+| [超级高德 339](https://github.com/i6941/super-amap/releases/download/v0.24.71/super-amap-code26000339.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000339 |
+| [LX 转接包 701](https://github.com/i6941/super-amap/releases/download/v0.24.71/aion-lx-amap-relay-code701.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
 | [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.59/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
 | [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.59/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
 

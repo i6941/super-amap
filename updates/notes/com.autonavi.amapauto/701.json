@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"f5dce6a4542eb2d12055c78b6786371e04e0debd901ae264540070c2d0c31770","summary":"修复自动 360 等待视频状态错过关闭时间的问题。倒挡或挡位不明时不发关闭请求。原厂退出按钮未改动，实际效果待实车验证。","versionCode":701}

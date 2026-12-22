@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"3a7a1bbb08d3bb8608b23136fc33ba23f732c765e7b43bd7e5b3d81f14388153","summary":"修复飞屏组件中可能导致地图意外退出的问题，保留设置首屏修复。请驻车后更新主包，再更新 LX 转接包到 701。行驶稳定性待实车验证。","versionCode":26000339}
