@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"73fc2fb21229f5efcf5e932e119629bdf25192e5d0b4cd51eb5a6e6b9f6b12c8","summary":"移除实验绘制开关，保留自动 360 定时修复。配合主包 340，在车主开启崩溃摘要及双包诊断后协助提取高德主进程崩溃摘要。实车待验。","versionCode":702}
