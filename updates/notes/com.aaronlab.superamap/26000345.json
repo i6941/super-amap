@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"9e436d9752676f50ad332b14de20a02cf3344f4bef650a5a9e0f030c058d6dc1","summary":"二维路口图按车道条下方空间等比放大并居中，保留转向和车道提示，补图期间暂收里程和到达时间。实车效果待验证。驻车后更新主包即可，已装 LX 704 无需重装。","versionCode":26000345}

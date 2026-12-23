@@ -1,17 +1,17 @@
 # 超级高德 · 广汽埃安 LX
 
-[下载 v0.24.76](https://github.com/i6941/super-amap/releases/tag/v0.24.76) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
+[下载 v0.24.77](https://github.com/i6941/super-amap/releases/tag/v0.24.77) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
 
 这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
 
-请驻车后在「高级设置 → 系统与更新 → 在线更新」先更新主包到 344，再更新 LX 转接包到 704。语音测试 11、手机反馈 2 保持不变。
+请驻车后在「高级设置 → 系统与更新 → 在线更新」更新主包到 345。已装 LX 转接包 704 的车友只需更新主包。语音测试 11 和手机反馈 2 保持不变。
 
 ## 第一次装，选哪个包？
 
 | 文件 | 装在哪里 | 用途 |
 | --- | --- | --- |
-| [超级高德 344](https://github.com/i6941/super-amap/releases/download/v0.24.76/super-amap-code26000344.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000344 |
-| [LX 转接包 704](https://github.com/i6941/super-amap/releases/download/v0.24.76/aion-lx-amap-relay-code704.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
+| [超级高德 345](https://github.com/i6941/super-amap/releases/download/v0.24.77/super-amap-code26000345.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000345 |
+| [LX 转接包 704](https://github.com/i6941/super-amap/releases/download/v0.24.77/aion-lx-amap-relay-code704.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
 | [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.59/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
 | [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.59/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
 
@@ -22,7 +22,7 @@
 | 场景 | 使用方法和限制 |
 | --- | --- |
 | 仪表导航 | 显示转向、车道、到达时间、路况和高速提示。仪表左侧有常驻车辆信息时，可在高级设置调避让。原车仪表是否隐藏胎压由车辆侧决定 |
-| 路口放大 | 保留高德路口图和普通补图，导航卡为路口图留出空间。缺图时取消额外方向示意，内存紧张或补图出错时可能停止补图 |
+| 路口放大 | 保留原生实景图。二维补图按车道条下方的空间等比放大，暂时收起里程和到达时间。内存紧张或补图出错时可能停止补图 |
 | 区间测速 | 上方显示当前时速，下方显示区间均速，限速单独标注。超限时对应数字和外圈变红。停车或时速无效时显示「--」 |
 | 到达回顾 | 统计齐全后显示约 20 秒，恢复导航或手动退出时收起。轨迹来自本次导航回调，仅暂存在内存，不保存或上传。有效点不足时只显示统计 |
 | 飞屏红绿灯 | 「飞屏红绿灯补充显示」默认关闭。需要时可驻车开启。只有高德提供有效灯态时才可能显示倒计时，通行请以现场信号灯为准 |
