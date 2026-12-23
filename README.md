@@ -1,17 +1,17 @@
 # 超级高德 · 广汽埃安 LX
 
-[下载 v0.24.80](https://github.com/i6941/super-amap/releases/tag/v0.24.80) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
+[下载 v0.24.81](https://github.com/i6941/super-amap/releases/tag/v0.24.81) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
 
 这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
 
-请驻车后在「高级设置 → 系统与更新 → 在线更新」更新 LX 转接包到 706。已装主包 346 的车友只需更新转接包。语音测试 11 和手机反馈 2 保持不变。
+请驻车后在「高级设置 → 系统与更新 → 在线更新」更新 LX 转接包到 707。已装主包 346 的车友只需更新转接包。语音测试 11 和手机反馈 2 保持不变。
 
 ## 第一次装，选哪个包？
 
 | 文件 | 装在哪里 | 用途 |
 | --- | --- | --- |
-| [超级高德 346](https://github.com/i6941/super-amap/releases/download/v0.24.80/super-amap-code26000346.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000346 |
-| [LX 转接包 706](https://github.com/i6941/super-amap/releases/download/v0.24.80/aion-lx-amap-relay-code706.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
+| [超级高德 346](https://github.com/i6941/super-amap/releases/download/v0.24.81/super-amap-code26000346.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000346 |
+| [LX 转接包 707](https://github.com/i6941/super-amap/releases/download/v0.24.81/aion-lx-amap-relay-code707.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
 | [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.59/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
 | [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.59/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
 
@@ -28,7 +28,7 @@
 | 飞屏红绿灯 | 「飞屏红绿灯补充显示」默认关闭。需要时可驻车开启。只有高德提供有效灯态时才可能显示倒计时，通行请以现场信号灯为准 |
 | 服务区充电 | 316 新增。登录车机高德、联网并有有效定位后，导航中按本方向第一服务区匹配充电子站。无需打开搜索页。读法见下方 |
 | 动态续航 | 主屏和仪表可分别设置。读数受近期有效行程、车况和驾驶习惯影响，不能据此判断实际电池容量 |
-| 右屏桌面 | 可选择桌面宠物、原车地图或新版地图。新版地图仍在测试，出现黑屏可先切回宠物或原车地图 |
+| 右屏桌面 | 驻车时，在宠物画面点右上角箭头试用新版地图，点爪印回宠物。检测到新版加载失败会切回原厂地图。原厂模式可在「高级设置 → 显示与导航 → 右屏桌面」重新选择 |
 | 自动 360 | 可选关闭、上电或挂挡触发。自动打开后默认 10 秒请求关闭，可拖动选择 1～15 秒。调用原车界面，冷车可能延迟或黑屏。驻车后可在设置反馈上一次画面 |
 | 车辆联动 | 多驾驶员、座椅和空调联动属于实验功能，依赖车辆配置。按需开启，先驻车核实实际动作。座椅默认停放满两小时后判断，6～72 小时旧天气最多一档，超过三天不自动开启 |
 
