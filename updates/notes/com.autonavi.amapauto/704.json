@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"5400bbb5bde6a32f9bb7f6c80e930b07869bbac3e03e2bc3f3753ceb2611d478","summary":"修复仪表诊断采集初始化失败。原车 360 关闭策略和语音控制未变。请驻车先更新主包到 344，再更新此包。","versionCode":704}
