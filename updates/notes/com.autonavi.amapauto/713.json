@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"4b29cb08bba012a66d66479f920df23ab4397d0f4a716559e019efda32a8e9a9","summary":"增加语音退出诊断，保留现有语音逻辑。诊断开启且系统允许时记录腾讯地图状态及桌面和飞屏切换事件，不录音，不上传原始日志。建议驻车配合主包 347 使用。","versionCode":713}
