@@ -1,17 +1,17 @@
 # 超级高德 · 广汽埃安 LX
 
-[下载 v0.24.74](https://github.com/i6941/super-amap/releases/tag/v0.24.74) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
+[下载 v0.24.75](https://github.com/i6941/super-amap/releases/tag/v0.24.75) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
 
 这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
 
-请驻车后在「高级设置 → 系统与更新 → 在线更新」更新主包到 342。LX 转接包仍为 702，已安装的无需重装。语音测试 11、手机反馈 2 保持不变。
+请驻车后在「高级设置 → 系统与更新 → 在线更新」先更新主包到 343，再更新 LX 转接包到 703。语音测试 11、手机反馈 2 保持不变。
 
 ## 第一次装，选哪个包？
 
 | 文件 | 装在哪里 | 用途 |
 | --- | --- | --- |
-| [超级高德 342](https://github.com/i6941/super-amap/releases/download/v0.24.74/super-amap-code26000342.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000342 |
-| [LX 转接包 702](https://github.com/i6941/super-amap/releases/download/v0.24.74/aion-lx-amap-relay-code702.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
+| [超级高德 343](https://github.com/i6941/super-amap/releases/download/v0.24.75/super-amap-code26000343.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000343 |
+| [LX 转接包 703](https://github.com/i6941/super-amap/releases/download/v0.24.75/aion-lx-amap-relay-code703.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
 | [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.59/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
 | [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.59/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
 
@@ -47,6 +47,8 @@
 高级设置里可以分别管理详细行程记录、主包诊断和转接包诊断。行程记录和主包诊断同时开启时会上传续航估算依据及有效行程汇总。转接包诊断涉及桌面、360、车辆配置和能源数据。双包诊断共用随机编号关联多次启动，不含 VIN，清除转接包数据后编号会更换。版本活跃统计另用本机随机编号。关闭诊断后，充电卡片仍可在本机匹配，查询附近充电站仍需联网。
 
 主包诊断还记录地图页面是否暂停、导航图标是否可用和路口绘制状态，不传图片和路线。可在「高级设置 → 调试与诊断」单独开启「高德崩溃摘要上报」，默认关闭。需要主包 340、LX 702 或更高版本，且两项诊断均已开启、系统允许读取。下次启动时尝试上报最近 24 小时内高德主进程最近一次崩溃的时间、类别和最多 12 帧的原生库编号及指令偏移，沿用现有诊断关联，不上传原始日志。系统回收、普通退后台和已被覆盖的日志可能无法识别。
+
+开启对应诊断后，还会记录路况数据的新旧程度、拥堵色段比例、仪表卡片绘制状态、退出导航指令的处理阶段、车辆接口可用性和 360 请求关闭后的状态。新增诊断不上传语音内容、屏幕图像或路线坐标。
 
 ## 特别致谢
 
