@@ -4,24 +4,24 @@
 
 桌面与原厂共存，不接管地图。建议驻车后从应用列表打开，保留原厂默认桌面。桌面诊断默认开启，可在「控制中心 → 应用与更新 → 诊断与反馈」关闭。基于 Open Car Project 适配，感谢上游贡献者。升级主包 349 后，可从桌面直达高德高级设置的四个页面。
 
-[下载 v0.24.84](https://github.com/i6941/super-amap/releases/tag/v0.24.84) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
+[下载 v0.24.85](https://github.com/i6941/super-amap/releases/tag/v0.24.85) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
 
 这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
 
-请驻车后在「高级设置 → 系统与更新 → 在线更新」检查更新。已装 LX 转接包 713 的车友只需更新主包。语音测试 11 和手机反馈 2 不变。
+请驻车后在「高级设置 → 系统与更新 → 在线更新」检查更新。已装主包 349 的车友只需更新 LX 转接包。语音测试 11 和手机反馈 2 不变。
 
 ## 第一次装，选哪个包？
 
 | 文件 | 装在哪里 | 用途 |
 | --- | --- | --- |
 | [超级高德 349](https://github.com/i6941/super-amap/releases/download/v0.24.84/super-amap-code26000349.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000349 |
-| [LX 转接包 713](https://github.com/i6941/super-amap/releases/download/v0.24.84/aion-lx-amap-relay-code713.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
+| [LX 转接包 714](https://github.com/i6941/super-amap/releases/download/v0.24.85/aion-lx-amap-relay-code714.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
 | [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.59/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
 | [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.59/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
 
 首次安装需手动完成。转接包涉及原车导航入口，先确认本车系统允许覆盖且有恢复途径。若出现签名不匹配或安装失败，请保留原车应用和数据，记下提示再反馈。一次只更新一个包，等高德重新打开后回到设置核对版本。
 
-转接包诊断开启且系统允许时，会记录腾讯语音报告的地图和导航状态、主屏前后台、仪表和桌面切换事件及相对时间。可在「高级设置 → 调试与诊断」关闭。语音退出逻辑保持不变，诊断效果待实车验证。不录音，不上传语音原文、原始日志、坐标或截图。
+转接包诊断开启且系统允许时，会记录腾讯语音报告的地图和导航状态、退出导航的唤醒和确认过程、主屏前后台、仪表和桌面切换事件及相对时间。714 增加 360 视频流、采集错误、图层和触摸转发事件，首次启动监听时最多回看前 15 秒的 360 事件。可在「高级设置 → 调试与诊断」关闭。不录音，不上传语音原文、原始日志、坐标、视频或截图。360 黑屏和语音退出仍待实车验证。
 
 ## 上车能用什么
 
