@@ -1,5 +1,9 @@
 # 超级高德 · 广汽埃安 LX
 
+**可选安装**　[LX 桌面 Beta 14](https://github.com/i6941/super-amap/releases/download/v0.24.83/lx-desktop-code61.apk) · [功能、诊断说明和实车待验项](https://github.com/i6941/super-amap/releases/tag/v0.24.83)
+
+桌面与原厂共存，不接管地图。建议驻车后从应用列表打开，保留原厂默认桌面。桌面诊断默认开启，可在「控制中心 → 应用与更新 → 诊断与反馈」关闭。基于 Open Car Project 适配，感谢上游贡献者。超级高德和转接包版本保持不变。
+
 [下载 v0.24.82](https://github.com/i6941/super-amap/releases/tag/v0.24.82) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
 
 这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
