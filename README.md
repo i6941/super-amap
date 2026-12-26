@@ -1,25 +1,27 @@
 # 超级高德 · 广汽埃安 LX
 
-**可选安装**　[LX 桌面 Beta 20](https://github.com/i6941/super-amap/releases/download/v0.24.92/lx-desktop-code69.apk) · [功能、诊断说明和实车待验项](https://github.com/i6941/super-amap/releases/tag/v0.24.92)
+**可选安装**　[LX 桌面 Beta 21](https://github.com/i6941/super-amap/releases/download/v0.24.93/lx-desktop-code70.apk) · [功能、诊断说明和实车待验项](https://github.com/i6941/super-amap/releases/tag/v0.24.93)
 
-驻车并结束导航后，在超级高德 353 的「高级设置 → 系统与更新 → 扩展工具」找到 LX 桌面，点「下载」，完成后点「安装」。首次按系统提示允许超级高德安装应用，返回后确认。装好后点「打开」，也可从应用列表进入。
+建议驻车后，在超级高德 354 的「高级设置 → 系统与更新 → 扩展工具」找到 LX 桌面，点「下载」，完成后点「安装」。首次按系统提示允许超级高德安装应用，返回后确认。装好后点「打开」，也可从应用列表进入。
 
 只有桌面时，在「控制中心 → 应用与更新 → 版本更新」点「检查更新」，再选超级高德「下载」。如需首次授权，等下载完成再授权，回到更新页点「安装」。这里只装主包，飞屏等联动需另装适配的 LX 转接包。
 
-桌面与原厂共存，不接管地图。建议驻车后从应用列表打开，保留原厂默认桌面。桌面诊断默认开启，可在「控制中心 → 应用与更新 → 诊断与反馈」关闭。基于 Open Car Project 适配，感谢上游贡献者。主包 349 起，可从桌面直达高德高级设置的四个页面。
+桌面与原厂共存，不接管地图。建议驻车后从应用列表打开，保留原厂默认桌面。桌面诊断默认开启，可在「控制中心 → 应用与更新 → 诊断与反馈」关闭。基于 Open Car Project 适配，感谢上游贡献者。导航、更新和诊断仍可从桌面直达高德相应页面。
 
-[高德和转接包 v0.24.92](https://github.com/i6941/super-amap/releases/tag/v0.24.92) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
+**桌面设置车辆联动**　配合 LX 转接包 717，打开「控制中心 → 车辆联动」，可以管理驾驶人档案、座椅与空调、自动 360、开机热点。高德 354 会把重复开关收起，在「系统与更新」保留桌面入口。未装或停用桌面后，重新打开高德设置就能继续调整，原有偏好保留。请在通电、驻车并挂入 P 挡后切换或保存档案。车辆联动仍需实车验证。
+
+[高德和转接包 v0.24.93](https://github.com/i6941/super-amap/releases/tag/v0.24.93) · [每版改了什么](https://github.com/i6941/super-amap/blob/main/CHANGELOG.md) · [手机反馈](https://amap.mantadesk.app/feedback/)
 
 这是车友为广汽埃安 LX 做的导航适配。中控用新版高德，仪表同步导航，原车桌面入口和语音通过 LX 转接包衔接。不同年款、配置和固件的表现可能不同。
 
-已有主包和转接包的车友，请驻车后在「高级设置 → 系统与更新 → 在线更新」重新检查，先更新主包 353，再更新转接包 716。若旧版仍提示正在导航，请先在高德中结束路线再试。仍被拦截时，可用下表的主包直接覆盖安装，保留原数据。启动后默认后台下载已装应用的新版，可能使用车机流量。可关闭「启动后自动下载更新」。语音测试 11 和手机反馈 2 不变。
+已有主包和转接包的车友，请驻车后在「高级设置 → 系统与更新 → 在线更新」重新检查，先更新主包 354，再更新转接包 717。若旧版仍提示正在导航，请先在高德中结束路线再试。仍被拦截时，可用下表的主包直接覆盖安装，保留原数据。启动后默认后台下载已装应用的新版，可能使用车机流量。可关闭「启动后自动下载更新」。语音测试 11 和手机反馈 2 不变。
 
 ## 第一次装，选哪个包？
 
 | 文件 | 装在哪里 | 用途 |
 | --- | --- | --- |
-| [超级高德 353](https://github.com/i6941/super-amap/releases/download/v0.24.92/super-amap-code26000353.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000353 |
-| [LX 转接包 716](https://github.com/i6941/super-amap/releases/download/v0.24.92/aion-lx-amap-relay-code716.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
+| [超级高德 354](https://github.com/i6941/super-amap/releases/download/v0.24.93/super-amap-code26000354.apk) | 车机，先装 | 主屏地图、仪表导航、高级设置和更新。完整版本号为 26000354 |
+| [LX 转接包 717](https://github.com/i6941/super-amap/releases/download/v0.24.93/aion-lx-amap-relay-code717.apk) | 适配的 LX 车机，后装 | 使用原车高德的包名，承接桌面、语音、飞屏唤起和部分车辆联动 |
 | [语音测试 11](https://github.com/i6941/super-amap/releases/download/v0.24.59/super-voice-kws-code11.apk) | 车机，可选 | 测试麦克风与离线唤醒，日常使用原车语音无需安装 |
 | [手机反馈 2](https://github.com/i6941/super-amap/releases/download/v0.24.59/feedback.apk) | Android 手机，可选 | 拍照、文字反馈。iPhone 用上方手机反馈网页 |
 
