@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"83a748c4e39f63f31e688e8164530ce41d7f2ac900a85ebdb5a4afda02c1f63c","summary":"修复部分设备已授权仍反复要求授权、无法安装的情况。由系统安装器确认权限。若旧版卡住，请从本次发布页下载主包 351 并驻车覆盖安装，保留原数据。转接包 715 和桌面 63 不变。","versionCode":26000351}
