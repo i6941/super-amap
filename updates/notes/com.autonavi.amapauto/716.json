@@ -1,0 +1,1 @@
+{"package":"com.autonavi.amapauto","sha256":"766611949590d09b7e4c7fc7ffcbc5adf992eb2a1850ef76490f361a9f47a17b","summary":"配合主包 353 处理已手动确认的安装，避免导航状态残留导致安装失败。请驻车后逐个确认。","versionCode":716}

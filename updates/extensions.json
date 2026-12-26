@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "efaba932d85222dde52f8002377cbb2258f47e51f66cea727286aca62713e0e9",
+      "sha256": "7a2f4f3dc9d05695b78bb460a06ae444991f83882f874750a282bf444321ea81",
       "size": 22037267,
-      "summary": "显示已打开的车门、前舱盖和尾门。数据可能延迟，未提示不代表已关闭。快捷菜单显示安装版本。与原厂共存，诊断可关闭，实车待验。",
-      "title": "LX 桌面 Beta 19",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.91/lx-desktop-code68.apk",
-      "versionCode": 68,
-      "versionName": "0.25.2-lx-beta19"
+      "summary": "在桌面手动确认安装或更新应用时，不再因挡位或状态未知被拦截。建议驻车操作。与原厂共存，诊断默认开启可关闭，实车待验。",
+      "title": "LX 桌面 Beta 20",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.92/lx-desktop-code69.apk",
+      "versionCode": 69,
+      "versionName": "0.25.2-lx-beta20"
     }
   ],
-  "mainVersionCode": 26000351,
-  "relayVersionCode": 715,
-  "release": "v0.24.91",
+  "mainVersionCode": 26000353,
+  "relayVersionCode": 716,
+  "release": "v0.24.92",
   "schema": 1,
-  "version": "v0.24.91"
+  "version": "v0.24.92"
 }
