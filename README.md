@@ -1,6 +1,6 @@
 # 超级高德 · 广汽埃安 LX
 
-**可选安装**　[LX 桌面 Beta 18](https://github.com/i6941/super-amap/releases/download/v0.24.90/lx-desktop-code66.apk) · [功能、诊断说明和实车待验项](https://github.com/i6941/super-amap/releases/tag/v0.24.90)
+**可选安装**　[LX 桌面 Beta 19](https://github.com/i6941/super-amap/releases/download/v0.24.91/lx-desktop-code68.apk) · [功能、诊断说明和实车待验项](https://github.com/i6941/super-amap/releases/tag/v0.24.91)
 
 驻车并结束导航后，在超级高德 351 的「高级设置 → 系统与更新 → 扩展工具」找到 LX 桌面，点「下载」，完成后点「安装」。首次按系统提示允许超级高德安装应用，返回后确认。装好后点「打开」，也可从应用列表进入。
 
