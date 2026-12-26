@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "bcc3d2a573fa18c200d096d17e99686eab43ebab522c35e9bda503805ee72910",
-      "size": 22037211,
-      "summary": "显示目标版本、下载进度和暂停安装原因。首次安装授权等下载结束，短时返回可继续确认。与原厂共存，诊断默认开启，可关闭。实车待验。",
-      "title": "LX 桌面 Beta 17",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.89/lx-desktop-code65.apk",
-      "versionCode": 65,
-      "versionName": "0.25.2-lx-beta17"
+      "sha256": "be43a5830f55c529bcd16147b5eb2edfbbf21102705a141a8897b38280d72629",
+      "size": 22037267,
+      "summary": "新增左右转向灯、远近光和倒挡提示。读取异常时隐藏，不联动摄像头。与原厂共存，诊断默认开启，可关闭。实车待验。",
+      "title": "LX 桌面 Beta 18",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.90/lx-desktop-code66.apk",
+      "versionCode": 66,
+      "versionName": "0.25.2-lx-beta18"
     }
   ],
   "mainVersionCode": 26000351,
   "relayVersionCode": 715,
-  "release": "v0.24.89",
+  "release": "v0.24.90",
   "schema": 1,
-  "version": "v0.24.89"
+  "version": "v0.24.90"
 }
