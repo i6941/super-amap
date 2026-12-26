@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "52c32b487d9a7114c796c4b9062d41cc91e692de380fbb07d649f76331d56f65",
-      "size": 22020827,
-      "summary": "可从桌面下载安装超级高德主包。与原厂桌面共存，建议保留原厂默认桌面。诊断默认开启，可关闭。实车待验。",
-      "title": "LX 桌面 Beta 15",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.86/lx-desktop-code62.apk",
-      "versionCode": 62,
-      "versionName": "0.25.2-lx-beta15"
+      "sha256": "06e85483f0009884abbf5b0260f595e4c5dd7dc2185a4f80e32511c4f99c5483",
+      "size": 22037211,
+      "summary": "桌面更新页支持同时下载两个应用，分别显示进度。安装前检查驻车状态，仍需逐个确认。与原厂共存，诊断默认开启，可关闭。实车待验。",
+      "title": "LX 桌面 Beta 16",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.87/lx-desktop-code63.apk",
+      "versionCode": 63,
+      "versionName": "0.25.2-lx-beta16"
     }
   ],
-  "mainVersionCode": 26000349,
-  "relayVersionCode": 714,
-  "release": "v0.24.86",
+  "mainVersionCode": 26000350,
+  "relayVersionCode": 715,
+  "release": "v0.24.87",
   "schema": 1,
-  "version": "v0.24.86"
+  "version": "v0.24.87"
 }
