@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "cb1301d64859eb75dcfe7e89f04ce8a99817cba412c3b0f76441a7a37d2b27cf",
+      "sha256": "52c32b487d9a7114c796c4b9062d41cc91e692de380fbb07d649f76331d56f65",
       "size": 22020827,
-      "summary": "与原车桌面共存，提供媒体、车辆快捷入口和应用更新。实车待验，建议先保留原车默认桌面。诊断默认开启，可关闭。",
-      "title": "LX 桌面 Beta 14",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.83/lx-desktop-code61.apk",
-      "versionCode": 61,
-      "versionName": "0.25.2-lx-beta14"
+      "summary": "可从桌面下载安装超级高德主包。与原厂桌面共存，建议保留原厂默认桌面。诊断默认开启，可关闭。实车待验。",
+      "title": "LX 桌面 Beta 15",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.86/lx-desktop-code62.apk",
+      "versionCode": 62,
+      "versionName": "0.25.2-lx-beta15"
     }
   ],
   "mainVersionCode": 26000349,
   "relayVersionCode": 714,
-  "release": "v0.24.85",
+  "release": "v0.24.86",
   "schema": 1,
-  "version": "v0.24.85"
+  "version": "v0.24.86"
 }
