@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"d27160031229b5d48787de8da3e1a597b989e2bf14cca4fa12c624723704ce01","summary":"保留原车默认桌面时，高德高级设置直接可用。只有 LX 已是系统默认桌面且对应页面可打开时，才显示 LX 设置入口。转接包 717 不变。","versionCode":26000356}
