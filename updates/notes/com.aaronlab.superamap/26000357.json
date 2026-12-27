@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"bf8dbeca171baf1409fdade274d4d8cb9d739ab9483c04f16e3121c1f1e577b2","summary":"本次只需更新超级高德。处理仪表转向卡片图文错配和绘制任务丢失，增加卡片停止刷新的诊断。已通过模拟回放，实车方向不一致的原因仍待确认。转接包 717、桌面 76 保持不变。","versionCode":26000357}
