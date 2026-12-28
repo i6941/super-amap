@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "599158bee03d3b2de943aafd648e238c2daee04cb50d56fbbe59a7ad9f2452c9",
-      "size": 22201107,
-      "summary": "新增默认桌面状态和切换入口，保留原车恢复。修复音乐漏切页及驾驶模式旧读数覆盖，优化车模边缘和右上避让。安装不自动接管，默认切换和媒体控制仍待实车验证。",
-      "title": "LX 桌面 Beta 29",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.98/lx-desktop-code78.apk",
-      "versionCode": 78,
-      "versionName": "0.25.2-lx-beta29"
+      "sha256": "7a68e6e5aa932758559ec288f75f6211d09bcad1918434b07cf78f13871715eb",
+      "size": 22233875,
+      "summary": "左上角找驾驶人，音符直达常用播放器。新增车模门灯提示，适配原车电台、QQ 音乐歌词和循环、酷狗概念版。播放和车况联动仍待更多实车验证。更新后如停在原车界面，按一次 Home 返回 LX。",
+      "title": "LX 桌面 Beta 30",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.99/lx-desktop-code79.apk",
+      "versionCode": 79,
+      "versionName": "0.25.2-lx-beta30"
     }
   ],
   "mainVersionCode": 26000357,
   "relayVersionCode": 717,
-  "release": "v0.24.98",
+  "release": "v0.24.99",
   "schema": 1,
-  "version": "v0.24.98"
+  "version": "v0.24.99"
 }
