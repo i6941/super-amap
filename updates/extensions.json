@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "b326b94c036abccdcd24dc9e4c5b952c8f9b0c8dad081c79ff5d998561f36777",
+      "sha256": "4df6051fad1fbe274e6cde5646e374519261c61ba448a77d0bee852d0da51770",
       "size": 22266643,
-      "summary": "LX 默认时移除可能卡在原车首页的临时入口。适配车型从 LX 首页点左侧四格键可打开 LX 应用列表。驾驶人 A/B、自动识别和原车账户在左上角，控制中心移到续航旁。首次打开仍可能卡顿。请驻车挂 P 挡后安装。",
-      "title": "LX 桌面 Beta 37",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.102/lx-desktop-code86.apk",
-      "versionCode": 86,
-      "versionName": "0.25.2-lx-beta37"
+      "summary": "减少误入原车首页、后台刷新和抽屉图标加载开销。配合转接包 721 改善四格键切换，增加驻车试开 360。黑屏、触摸和卡顿仍待实测。",
+      "title": "LX 桌面 Beta 38",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.103/lx-desktop-code87.apk",
+      "versionCode": 87,
+      "versionName": "0.25.2-lx-beta38"
     }
   ],
   "mainVersionCode": 26000358,
-  "relayVersionCode": 719,
-  "release": "v0.24.102",
+  "relayVersionCode": 721,
+  "release": "v0.24.103",
   "schema": 1,
-  "version": "v0.24.102"
+  "version": "v0.24.103"
 }
