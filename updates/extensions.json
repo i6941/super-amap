@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "7a68e6e5aa932758559ec288f75f6211d09bcad1918434b07cf78f13871715eb",
+      "sha256": "ed02ee4411a4edc783a55ad6c4b4d9a73f02fe087e6a6bafbf3aa7d31f84e289",
       "size": 22233875,
-      "summary": "左上角找驾驶人，音符直达常用播放器。新增车模门灯提示，适配原车电台、QQ 音乐歌词和循环、酷狗概念版。播放和车况联动仍待更多实车验证。更新后如停在原车界面，按一次 Home 返回 LX。",
-      "title": "LX 桌面 Beta 30",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.99/lx-desktop-code79.apk",
-      "versionCode": 79,
-      "versionName": "0.25.2-lx-beta30"
+      "summary": "LX 桌面 Beta 31。配合转接包 719，在桌面切换中设 LX 为默认后，可选开机恢复 LX。安装不会自动改默认。请驻车后确认安装。",
+      "title": "LX 桌面 Beta 31",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.101/lx-desktop-code80.apk",
+      "versionCode": 80,
+      "versionName": "0.25.2-lx-beta31"
     }
   ],
   "mainVersionCode": 26000358,
-  "relayVersionCode": 717,
-  "release": "v0.24.100",
+  "relayVersionCode": 719,
+  "release": "v0.24.101",
   "schema": 1,
-  "version": "v0.24.100"
+  "version": "v0.24.101"
 }
