@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "4df6051fad1fbe274e6cde5646e374519261c61ba448a77d0bee852d0da51770",
+      "sha256": "4aa93eb3ea6c44175f482e94a26abaf313f4fc315d1bf5c0a8c1caf1a719f411",
       "size": 22266643,
-      "summary": "减少误入原车首页、后台刷新和抽屉图标加载开销。配合转接包 721 改善四格键切换，增加驻车试开 360。黑屏、触摸和卡顿仍待实测。",
-      "title": "LX 桌面 Beta 38",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.103/lx-desktop-code87.apk",
-      "versionCode": 87,
-      "versionName": "0.25.2-lx-beta38"
+      "summary": "自动 360 可选择按键或语音指令，驻车试开共用选择。请先更新转接包至 722。语音指令受车型限制，两种方式实车待验。",
+      "title": "LX 桌面 Beta 39",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.104/lx-desktop-code88.apk",
+      "versionCode": 88,
+      "versionName": "0.25.2-lx-beta39"
     }
   ],
-  "mainVersionCode": 26000358,
-  "relayVersionCode": 721,
-  "release": "v0.24.103",
+  "mainVersionCode": 26000359,
+  "relayVersionCode": 722,
+  "release": "v0.24.104",
   "schema": 1,
-  "version": "v0.24.103"
+  "version": "v0.24.104"
 }
