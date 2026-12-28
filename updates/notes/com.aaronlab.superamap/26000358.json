@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"120de5423af11dc9be0babe9bc6b989e61f9d8138afbf261b6dab7e4ccadcd3f","summary":"超级高德 358 修复后台推送查询原车账号被拒绝时的进程异常。仅更新主包，转接包 717 和桌面 79 不变。驻车并结束导航后手动确认安装。","versionCode":26000358}
