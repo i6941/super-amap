@@ -1,18 +1,19 @@
 name: 问题反馈 / Bug 反馈
-description: 按提示填写版本号、现象和照片即可，不会填也可以直接贴图
+description: 说明失败在哪一步即可。未装上可填安装包文件名和最后一行报错。
 title: "[反馈] "
 labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        感谢反馈！请尽量提供版本号和一张手机实拍照片，能大大加快定位速度。
+        安装失败可先看[转接包覆盖安装和常见报错](https://github.com/i6941/super-amap#install-help)。
+        这是公开页面。请勿粘贴完整日志或设备列表，照片请遮住地址、车牌、账号、序列号和配对码。
   - type: input
     id: versions
     attributes:
-      label: 主包 & 转接包版本号
-      description: 打开车机「超级高德 → 高级设置」，页面顶部有显示（例如：code254 / code640）
-      placeholder: "例如：主包 code254 / 转接包 code640"
+      label: 涉及的组件和版本或文件名
+      description: 能进入应用时查看高级设置或应用与更新。安装失败可写文件名和“未装上”，不清楚的填“不确定”。
+      placeholder: "例如 主包 357 已成功，LX 转接包 717 未装上"
     validations:
       required: true
   - type: dropdown
@@ -31,7 +32,8 @@ body:
       label: 问题涉及哪个功能（可多选）
       options:
         - label: "C 屏 / 仪表飞屏显示或遮挡"
-        - label: "右桌面（主屏桌面）地图接管"
+        - label: "原车桌面地图或宠物"
+        - label: "LX 桌面 / 默认桌面 / 设置中心"
         - label: "开机自动 360"
         - label: "座椅通风/加热 / 空调联动 / 冷凝水"
         - label: "开机热点 / USB ADB / 网络 ADB"
@@ -41,12 +43,12 @@ body:
     id: description
     attributes:
       label: 具体现象与复现步骤
-      description: 尽量写清楚“做了什么操作 → 出现了什么异常 → 车上有没有特殊提示”
-      placeholder: "例如：冷启动挂 D 挡后，360 没有自动弹出；或者右桌面显示黑屏..."
+      description: 如果安装失败，请写安装方式、失败组件、是否用了 -r 和最后一行报错。其他问题请描述操作和现象。
+      placeholder: "例如 主包装好了。电脑用 adb install zjb.apk，报 INSTALL_FAILED_ALREADY_EXISTS，包名 com.autonavi.amapauto。"
     validations:
       required: true
   - type: textarea
     id: media
     attributes:
-      label: 手机实拍照片 / 诊断信息（可选，强烈建议贴图）
-      description: 把手机拍的中控屏或仪表盘照片直接拖到这里即可；如在「调试与诊断」保存了诊断，也可贴在这里。
+      label: 补充说明或已遮挡个人信息的照片（可选）
+      description: 能用一句话描述就不用传图。请先确认没有个人信息，不要上传诊断文件。
