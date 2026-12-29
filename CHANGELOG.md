@@ -1,3 +1,14 @@
+## v0.24.105 · LX 座椅自动加热和通风可选「每次上电」
+
+**[超级高德 360](https://github.com/i6941/super-amap/releases/download/v0.24.105/super-amap-code26000360.apk)** · **[LX 转接包 723](https://github.com/i6941/super-amap/releases/download/v0.24.105/aion-lx-amap-relay-code723.apk)** · **[LX 桌面 Beta 40（89）](https://github.com/i6941/super-amap/releases/download/v0.24.105/lx-desktop-code89.apk)**
+
+- **怎么选**　在超级高德「高级设置 → 车辆自动化」或 LX 桌面「设置中心 → 车辆联动 → 座椅与空调」里，找到主驾座椅的「最短停放时间」。两边共用，改好后下次上电生效。
+- **默认 30 分钟**　原来的默认 2 小时随升级改为 30 分钟。可选每次上电、15 分钟、30 分钟、1 小时或 2 小时。想沿用 2 小时可重新选择。这个时间指停车间隔，不控制加热持续多久。
+- **每次上电**　短停也会按室外温度和已设档位判断。天冷加热，天热通风，温度适宜时不启动。途中手动关闭后，同一趟不会因为转接包重启再打开。
+- **更新**　驻车、挂 P 挡并结束导航后，老用户先更新转接包，再更新主包和已安装的 LX 桌面。首次安装先装主包。桌面可选，旧版界面可能仍按整小时显示。语音测试 11、手机反馈 2 沿用原包。
+- **兼容与验证**　自动 360 兼容了部分 G6SA 车型名称写法，保留原车配置检查。已通过离线回放、构建和签名核对。停放时间为估算值，短停、休眠唤醒和实车座椅反应待验证。360 黑屏和触控、原车三键失效、部分车机卡顿、打开高德偶发黑屏、导航偶发退出、开机飞屏速度、导航卡片与路线一致性、仪表空黑条、语音退出及录音仍在跟踪。
+- 感谢 Open Car Project 贡献者、金牌测试车友「树叶」、车友「我要去钓蟹」和参与实测的车友。
+
 ## v0.24.104 · LX 自动 360 可选择打开方式
 
 **[超级高德 359](https://github.com/i6941/super-amap/releases/download/v0.24.104/super-amap-code26000359.apk)** · **[LX 转接包 722](https://github.com/i6941/super-amap/releases/download/v0.24.104/aion-lx-amap-relay-code722.apk)** · **[LX 桌面 Beta 39（88）](https://github.com/i6941/super-amap/releases/download/v0.24.104/lx-desktop-code88.apk)**

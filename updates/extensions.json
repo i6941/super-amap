@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "4aa93eb3ea6c44175f482e94a26abaf313f4fc315d1bf5c0a8c1caf1a719f411",
+      "sha256": "030ec64083e49264a56e240d412dc29ff6adc855828a404b1289a53361a91391",
       "size": 22266643,
-      "summary": "自动 360 可选择按键或语音指令，驻车试开共用选择。请先更新转接包至 722。语音指令受车型限制，两种方式实车待验。",
-      "title": "LX 桌面 Beta 39",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.104/lx-desktop-code88.apk",
-      "versionCode": 88,
-      "versionName": "0.25.2-lx-beta39"
+      "summary": "「车辆联动 → 座椅与空调」新增停放时间，支持每次上电。与超级高德共用，需 LX 转接包 723。",
+      "title": "LX 桌面 Beta 40",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.105/lx-desktop-code89.apk",
+      "versionCode": 89,
+      "versionName": "0.25.2-lx-beta40"
     }
   ],
-  "mainVersionCode": 26000359,
-  "relayVersionCode": 722,
-  "release": "v0.24.104",
+  "mainVersionCode": 26000360,
+  "relayVersionCode": 723,
+  "release": "v0.24.105",
   "schema": 1,
-  "version": "v0.24.104"
+  "version": "v0.24.105"
 }
