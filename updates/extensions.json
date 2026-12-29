@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "116aa2534479c907ad6dce7ccf01584d8b9e5607f7fb8de9a7bf4f47b4413576",
+      "sha256": "cb4026a839a7c6af1e360696cafc9f55a0a3f112bf017f7f111c2b242f812d21",
       "size": 22299411,
-      "summary": "LX 桌面 Beta 45。在设置中心的车辆联动 → 自动 360 增加驻车试开，通电、停稳、挂 P 挡即可检查，建议使用转接包 724。调整应用列表加载和首页刷新，增加慢帧分类。360 画面、触控、三键和卡顿待实车复测。",
-      "title": "LX 桌面 Beta 45",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.111/lx-desktop-code94.apk",
-      "versionCode": 94,
-      "versionName": "0.25.2-lx-beta45"
+      "summary": "LX 桌面 Beta 46。修复冷启动时左侧三键背后短暂闪白。模拟器已复测，原车待核对。三键、空调避让、360 入口保持原样。只需更新桌面。",
+      "title": "LX 桌面 Beta 46",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.112/lx-desktop-code95.apk",
+      "versionCode": 95,
+      "versionName": "0.25.2-lx-beta46"
     }
   ],
   "mainVersionCode": 26000363,
   "relayVersionCode": 724,
-  "release": "v0.24.111",
+  "release": "v0.24.112",
   "schema": 1,
-  "version": "v0.24.111"
+  "version": "v0.24.112"
 }
