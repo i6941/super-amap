@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "09cf755ed63ee034192cf2c37de28978ca8cb96ca93045d57d4854f408b8afb3",
+      "sha256": "d2e42def46bba3956a24c1912dcca10e8b928e039a7eae895b46821a89e7ada2",
       "size": 22348563,
-      "summary": "新增纯底栏，系统栏仍占位时自动左下避让。改进默认桌面选择、应用列表与安装授权。左上角驾驶人可改称呼，驻车点选即可切换。诊断页可查看本次慢帧。显示适配请搭配转接包 725。三键、开机和流畅度待实车验证。",
-      "title": "LX 桌面 Beta 49",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.113/lx-desktop-code98.apk",
-      "versionCode": 98,
-      "versionName": "0.25.2-lx-beta49"
+      "summary": "LX 桌面 Beta 50。首页复核播放器的曲目和状态，切歌时减少队列读取和封面写入。打开应用列表后暂停下层首页刷新。保留纯底栏和左下避让。仅更新桌面，三键、流畅度和原车音乐控制待实车验证。",
+      "title": "LX 桌面 Beta 50",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.114/lx-desktop-code99.apk",
+      "versionCode": 99,
+      "versionName": "0.25.2-lx-beta50"
     }
   ],
   "mainVersionCode": 26000364,
   "relayVersionCode": 725,
-  "release": "v0.24.113",
+  "release": "v0.24.114",
   "schema": 1,
-  "version": "v0.24.113"
+  "version": "v0.24.114"
 }

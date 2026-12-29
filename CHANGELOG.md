@@ -1,3 +1,17 @@
+## v0.24.114 · LX 桌面 Beta 50（99）· 媒体卡和应用列表
+
+**[下载 LX 桌面 Beta 50（99）](https://github.com/i6941/super-amap/releases/download/v0.24.114/lx-desktop-code99.apk)** · [超级高德 364 和 LX 转接包 725](https://github.com/i6941/super-amap/releases/tag/v0.24.113)
+
+本次只更新桌面。已安装的车友可在驻车后打开「控制中心 → 设置中心 → 应用与更新」，检查更新并确认安装。未使用 LX 桌面的车友可跳过。
+
+- 支持系统媒体会话的播放器切歌或暂停时，桌面会在首页可见时复核曲目和状态。点按控制键时若音源或曲目已变化，会提示重新选择，避免误控。
+- 播放进度变化时复用已有列表。快速切歌时，封面缓存按顺序写入，只保留最新一份待写内容。打开应用列表后，暂停下层首页的播放进度和导航提示刷新。
+- 保留纯底栏和「左下避让」。如原车按键或空调挡住操作，先切回「左下避让」。
+
+已完成本地构建、签名校验与单元测试，尚未实车验证。原车 QQ 音乐使用独立接口，切歌和电台调频仍待实测。原车三键失灵、整机卡顿、开机默认、360 画面与触控仍需复测。超级高德、转接包、语音测试 11 和手机反馈 2 均未改动。
+
+感谢 Open Car Project 贡献者、金牌测试车友「树叶」、车友「我要去钓蟹」和参与反馈、实测的车友。
+
 ## v0.24.113 · LX 纯底栏与仪表到达小卡
 
 **[超级高德 364](https://github.com/i6941/super-amap/releases/download/v0.24.113/super-amap-code26000364.apk)** · **[LX 转接包 725](https://github.com/i6941/super-amap/releases/download/v0.24.113/aion-lx-amap-relay-code725.apk)** · **[LX 桌面 Beta 49（98）](https://github.com/i6941/super-amap/releases/download/v0.24.113/lx-desktop-code98.apk)**
