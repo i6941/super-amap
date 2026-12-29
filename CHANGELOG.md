@@ -1,3 +1,13 @@
+## v0.24.110 · 仪表路口图边缘对齐，在线更新区分失败原因
+
+**[超级高德 363](https://github.com/i6941/super-amap/releases/download/v0.24.110/super-amap-code26000363.apk)** · **[LX 转接包 724](https://github.com/i6941/super-amap/releases/download/v0.24.110/aion-lx-amap-relay-code724.apk)** · **[LX 桌面 Beta 44（93）](https://github.com/i6941/super-amap/releases/download/v0.24.110/lx-desktop-code93.apk)**
+
+- **只更新超级高德主包。** 请驻车并结束导航后更新到 363。已装转接包 724、桌面 Beta 44（93）的车友无需重装这两项。语音测试 11、手机反馈 2 也保持不变。
+- **仪表路口图。** 调整高德在前台时补充显示的二维路口图，去掉与上卡之间的留缝。有车道条时，图的左右边缘也跟上卡对齐。空间不足时略压缩高度，保留完整道路，不改变路线和转向提示。
+- **在线更新。** 旧版显示「安装包校验失败」时，先点「重新检查更新」。如果转接包已经是 724，就不用重复装。新版在安装返回或回调中断后复核本机版本和身份，避免把已装新版提示为校验失败。损坏的更新缓存可以重新下载，签名或组件异常请停止安装并反馈，切勿卸载原车高德。
+- **验证范围。** 已在 Android 8.1 模拟器复核正式转接包、安装结果回读、缓存异常和不同车道布局，尚未实车验证。路口图比例、部分车机三键无响应或卡顿、360 黑屏与触控、开机飞屏速度、导航偶发退出、主屏黑屏、导航卡片与路线不一致、仪表空黑条、语音退出及录音仍需实车复核。
+- 感谢 Open Car Project 贡献者、金牌测试车友「树叶」、车友「我要去钓蟹」和参与实测的车友。
+
 ## v0.24.109 · LX 桌面 Beta 44 恢复驻车试开 360，酷狗车机版可试用全屏
 
 **[超级高德 362](https://github.com/i6941/super-amap/releases/download/v0.24.109/super-amap-code26000362.apk)** · **[LX 转接包 724](https://github.com/i6941/super-amap/releases/download/v0.24.109/aion-lx-amap-relay-code724.apk)** · **[LX 桌面 Beta 44（93）](https://github.com/i6941/super-amap/releases/download/v0.24.109/lx-desktop-code93.apk)**
