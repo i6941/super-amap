@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "20a43a090b0926fe1d113fb405d18f76ac1444bd771ab8865baa0f680c7d1279",
-      "size": 22283027,
-      "summary": "修复转接包更新后驻车试开 360 入口消失。已装 723 也能识别。配合 724 可在设置中心的「应用与更新 → 显示适配」试用酷狗车机版全屏。请驻车测试，实车效果待验证。",
-      "title": "LX 桌面 Beta 44",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.109/lx-desktop-code93.apk",
-      "versionCode": 93,
-      "versionName": "0.25.2-lx-beta44"
+      "sha256": "116aa2534479c907ad6dce7ccf01584d8b9e5607f7fb8de9a7bf4f47b4413576",
+      "size": 22299411,
+      "summary": "LX 桌面 Beta 45。在设置中心的车辆联动 → 自动 360 增加驻车试开，通电、停稳、挂 P 挡即可检查，建议使用转接包 724。调整应用列表加载和首页刷新，增加慢帧分类。360 画面、触控、三键和卡顿待实车复测。",
+      "title": "LX 桌面 Beta 45",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.111/lx-desktop-code94.apk",
+      "versionCode": 94,
+      "versionName": "0.25.2-lx-beta45"
     }
   ],
   "mainVersionCode": 26000363,
   "relayVersionCode": 724,
-  "release": "v0.24.110",
+  "release": "v0.24.111",
   "schema": 1,
-  "version": "v0.24.110"
+  "version": "v0.24.111"
 }
