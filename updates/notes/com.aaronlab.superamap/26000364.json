@@ -1,0 +1,1 @@
+{"package":"com.aaronlab.superamap","sha256":"adc36ce1c51ec7b71f8daf7695fa0e5eec7ab40b4cbaf7c87a9d02da4cd48a18","summary":"仪表到达提醒改为右上角小卡，通常 3 秒。有稳定统计时显示里程和时长，5 秒后收起，不再放大。主屏到达页不变。已做模拟器验证，实车待验。请驻车并结束导航后更新。","versionCode":26000364}
