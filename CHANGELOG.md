@@ -1,3 +1,14 @@
+## v0.24.109 · LX 桌面 Beta 44 恢复驻车试开 360，酷狗车机版可试用全屏
+
+**[超级高德 362](https://github.com/i6941/super-amap/releases/download/v0.24.109/super-amap-code26000362.apk)** · **[LX 转接包 724](https://github.com/i6941/super-amap/releases/download/v0.24.109/aion-lx-amap-relay-code724.apk)** · **[LX 桌面 Beta 44（93）](https://github.com/i6941/super-amap/releases/download/v0.24.109/lx-desktop-code93.apk)**
+
+- **怎么更？** 请驻车并结束导航后更新 LX 桌面和转接包。已装超级高德 362 无需重装。语音测试 11、手机反馈 2 沿用原包。
+- **找回「驻车试开 360」。** 旧桌面会漏认转接包 723。请把桌面更新到 Beta 44，只升转接包无法找回入口。新版能识别 723，从 724 起桌面会读取转接包支持的功能。通电、停稳、挂 P 挡并确认环视关闭后，在 LX「控制中心」试开一次。自动 360 的指令和触发条件没改。黑屏或无法切换视角、退出时，请关闭自动 360，使用原车实体键。
+- **酷狗音乐车机版全屏试用。** 装好 724 和 Beta 44 后，进入「设置中心 → 应用与更新 → 显示适配」，可试用 20 秒。默认关闭，仅尝试隐藏酷狗左侧导航栏。若能正常返回且触控可用，可在倒计时结束前点「保留自动全屏」，否则到时尝试恢复。两角的空调仍可能遮挡。卸载转接包前请先点「恢复原始显示」。
+- **手机网页反馈。** 改善带照片发送和失败提示。未收到回执时保留草稿，重新打开页面后可再点发送。
+- **验证范围。** 已做离线检查和 Android 8.1 模拟器测试，未实车验证。路口放大图与上卡留缝、部分车机三键无响应或卡顿、360 黑屏与触控、开机飞屏速度、导航偶发退出、主屏黑屏、导航卡片与路线不一致、仪表空黑条、语音退出及录音仍在跟踪。
+- 感谢 Open Car Project 贡献者、金牌测试车友「树叶」、车友「我要去钓蟹」和参与实测的车友。
+
 ## v0.24.108 · 超级高德 362，地图性能默认中档，后续保留手动选择
 
 **[超级高德 362](https://github.com/i6941/super-amap/releases/download/v0.24.108/super-amap-code26000362.apk)** · **[LX 转接包 723](https://github.com/i6941/super-amap/releases/download/v0.24.108/aion-lx-amap-relay-code723.apk)** · **[LX 桌面 Beta 43（92）](https://github.com/i6941/super-amap/releases/download/v0.24.108/lx-desktop-code92.apk)**
