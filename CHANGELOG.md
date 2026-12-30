@@ -1,3 +1,18 @@
+## v0.24.119 · LX 桌面 Beta 56（105）
+
+**[下载 LX 桌面 Beta 56](https://github.com/i6941/super-amap/releases/download/v0.24.119/lx-desktop-code105.apk)** · [首次安装说明](https://github.com/i6941/super-amap#packages) · [高德和转接包下载](https://github.com/i6941/super-amap/releases/tag/v0.24.118)
+
+这次只更新桌面。请驻车并结束导航后安装。升级后如果回到原车首页，已将 LX 设为默认的车友可以按一次主页键。
+
+- **收音机**　原车电台提供频率和播放状态时，底栏与大卡同步显示。底栏可以播放、暂停和切到下一台。需要微调本地频率时，点频率回到大卡，使用「频率 −」或「频率 ＋」。
+- **时音**　从收音机切回时音后，如果点播放约 2 秒仍处于暂停，桌面会显示「打开时音」。点进去再按一次播放即可尝试恢复。不会自动跳转或反复抢播。
+
+一台 LX 驻车实测，两处显示的电台频率一致，从底栏暂停后两处同步变为播放键。「打开时音」可以进入应用，点应用内播放键后恢复播放。实际切台、频率微调和其他车机版本仍待验证。
+
+超级高德 368、LX 转接包 730、语音测试 11 和手机反馈 2 均沿用。自动 360 默认关闭，旧版方式可能黑屏或触控失效，建议使用原车实体键。
+
+感谢 Open Car Project 贡献者、金牌测试车友「树叶」、车友「我要去钓蟹」和参与反馈、实测的车友。
+
 ## v0.24.118 · 超级高德 368、LX 转接包 730 与 LX 桌面 Beta 55（104）
 
 **[超级高德 368](https://github.com/i6941/super-amap/releases/download/v0.24.118/super-amap-code26000368.apk)** · **[LX 转接包 730](https://github.com/i6941/super-amap/releases/download/v0.24.118/aion-lx-amap-relay-code730.apk)** · **[LX 桌面 Beta 55（104）](https://github.com/i6941/super-amap/releases/download/v0.24.118/lx-desktop-code104.apk)**
