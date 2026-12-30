@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "015c2206874630fe62a9a27a0a6da48f01539ca5e267f1d1de437c92ba99a29f",
-      "size": 22492623,
-      "summary": "移除首页和控制中心的 360 试开入口，设置中保留。改善返回桌面的原车栏常驻和媒体卡丢失。搭配转接包 729，时音可显示播放控件和同步歌词。",
-      "title": "LX 桌面 Beta 54",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.117/lx-desktop-code103.apk",
-      "versionCode": 103,
-      "versionName": "0.25.2-lx-beta54"
+      "sha256": "f360b7845ed96dcda2995dd163e3604c1a1191e741ad27b833041876b2726c73",
+      "size": 22525391,
+      "summary": "音乐键用角标显示将打开的播放器。可选时音作为开机任务，长按应用可固定到底栏。电台显示下一台。新增推荐应用和卸载入口，配合主包 368 显示动态续航。",
+      "title": "LX 桌面 Beta 55",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.118/lx-desktop-code104.apk",
+      "versionCode": 104,
+      "versionName": "0.25.2-lx-beta55"
     }
   ],
-  "mainVersionCode": 26000367,
-  "relayVersionCode": 729,
-  "release": "v0.24.117",
+  "mainVersionCode": 26000368,
+  "relayVersionCode": 730,
+  "release": "v0.24.118",
   "schema": 1,
-  "version": "v0.24.117"
+  "version": "v0.24.118"
 }
