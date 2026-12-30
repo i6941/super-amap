@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "8c71267ec0c0f201dce7df5249e69b8c2ed8d51416cabb410bf8a855be6be94f",
+      "sha256": "b32e1f26b2d6bc49de210fef1834ddd3065386e8306f117051ad2b673c49132e",
       "size": 180550645,
-      "summary": "LX 桌面 Beta 57 内置小安。驻车后在「桌面与外观」选小安，点首页语音框试报时，可另开免费聊天。新增分通道音量。默认保留原车语音，联网默认关闭。实车收音、音量和网络待验。",
-      "title": "LX 桌面 Beta 57",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.120/lx-desktop-code106.apk",
-      "versionCode": 106,
-      "versionName": "0.25.2-lx-beta57"
+      "summary": "LX 桌面 Beta 58 优化小安断句和句间停顿，报时改用上午、下午等说法。默认保留原车语音，聊天可选。已做电脑试听，实车收音、起播和联网待验。请驻车后安装。",
+      "title": "LX 桌面 Beta 58",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.121/lx-desktop-code107.apk",
+      "versionCode": 107,
+      "versionName": "0.25.2-lx-beta58"
     }
   ],
   "mainVersionCode": 26000368,
   "relayVersionCode": 730,
-  "release": "v0.24.120",
+  "release": "v0.24.121",
   "schema": 1,
-  "version": "v0.24.120"
+  "version": "v0.24.121"
 }
