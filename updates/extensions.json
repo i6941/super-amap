@@ -16,18 +16,30 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "b32e1f26b2d6bc49de210fef1834ddd3065386e8306f117051ad2b673c49132e",
-      "size": 180550645,
-      "summary": "LX 桌面 Beta 58 优化小安断句和句间停顿，报时改用上午、下午等说法。默认保留原车语音，聊天可选。已做电脑试听，实车收音、起播和联网待验。请驻车后安装。",
-      "title": "LX 桌面 Beta 58",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.121/lx-desktop-code107.apk",
-      "versionCode": 107,
-      "versionName": "0.25.2-lx-beta58"
+      "sha256": "72f46c1ab54c8ebecb849b203307dbea5f656bdd0bea7317f70e24289b01622e",
+      "size": 49354686,
+      "summary": "LX 桌面 Beta 59 约 47 MiB。继续用原车语音只需更新桌面。小安改为可选语音包，旧版用户也需下载后重新选择。启用后随车机启动，在本地听「你好，小安」。可切回原车语音。已离线验证，实车唤醒、长按和起播待验。驻车后安装。",
+      "title": "LX 桌面 Beta 59",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.122/lx-desktop-code108.apk",
+      "versionCode": 108,
+      "versionName": "0.25.2-lx-beta59"
+    },
+    {
+      "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
+      "id": "lx-voice-pack",
+      "package": "xyz.aaron.aionlx.voicepack",
+      "sha256": "841ccd52c4e03da70d2aa668dc7743baa77c40226c4d143bea2244c92130c0eb",
+      "size": 337500198,
+      "summary": "适用于 LX 桌面 Beta 59 及以上。含唤醒、离线识别、自然声 Melo 和快速声小雅，约 322 MiB。建议连 Wi-Fi，下载后点「使用语音包」，再到语音助手选择小安。桌面升级无需重下。非商业使用。",
+      "title": "小安语音包",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.122/lx-voice-pack-code1.apk",
+      "versionCode": 1,
+      "versionName": "1"
     }
   ],
   "mainVersionCode": 26000368,
   "relayVersionCode": 730,
-  "release": "v0.24.121",
+  "release": "v0.24.122",
   "schema": 1,
-  "version": "v0.24.121"
+  "version": "v0.24.122"
 }
