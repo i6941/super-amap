@@ -1,3 +1,17 @@
+## v0.24.117 · 超级高德 367、LX 转接包 729 与 LX 桌面 Beta 54（103）
+
+**[超级高德 367](https://github.com/i6941/super-amap/releases/download/v0.24.117/super-amap-code26000367.apk)** · **[LX 转接包 729](https://github.com/i6941/super-amap/releases/download/v0.24.117/aion-lx-amap-relay-code729.apk)** · **[LX 桌面 Beta 54（103）](https://github.com/i6941/super-amap/releases/download/v0.24.117/lx-desktop-code103.apk)**
+
+请驻车并结束导航后，依次更新主包、转接包和桌面。桌面可选。
+
+- **自动 360 默认关闭。** 转接包 729 新装或首次升级时关闭自动启动和起步后补开。以前开启过的车友如需使用，请重新选择一次，之后会保留选择。原车实体键和倒挡影像不变。
+- **360 只在设置里。** LX 首页和控制中心移除了试开入口。可在「设置中心 → 车辆联动 → 自动 360」或超级高德「高级设置 → 车辆自动化」选打开方式。旧版仅用于自动启动，**可能黑屏、无法切视角或无法点退出**。建议保持关闭，使用原车实体键。
+- **LX 桌面和时音。** 改善从第三方应用返回后原车栏一直显示、轻触悬浮键误拖动的问题。时音播放时可显示封面、播放控件和同步歌词。点「歌词」看三行，点「封面」切回。可用内容取决于播放器和歌曲。
+- **飞屏路口图。** 对卡片下方的窄缝增加识别，保持车道和仪表下边界不变。
+
+一台 LX 已实测自动 360 默认关闭、首页和控制中心无试开入口，时音播放时可用悬浮主页键回桌面并保留歌词和控制。路口接缝已做离线回放，实际过路口、跨重启和其他固件待复验。自动 360 仍可能无画面，本次未验证旧版自动打开。语音测试 11、手机反馈 2 不变。
+
+感谢 Open Car Project 贡献者、金牌测试车友「树叶」、车友「我要去钓蟹」和参与反馈、实测的车友。
 ## v0.24.116 · 超级高德 366、LX 转接包 728 与 LX 桌面 Beta 53（102）
 
 **[超级高德 366](https://github.com/i6941/super-amap/releases/download/v0.24.116/super-amap-code26000366.apk)** · **[LX 转接包 728](https://github.com/i6941/super-amap/releases/download/v0.24.116/aion-lx-amap-relay-code728.apk)** · **[LX 桌面 Beta 53（102）](https://github.com/i6941/super-amap/releases/download/v0.24.116/lx-desktop-code102.apk)**
