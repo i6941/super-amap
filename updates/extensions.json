@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "a13ee29cd00f2f4b38d4d790008fa4638dcb7560668f5cdecb69cd2cf6c90dbb",
-      "size": 22525391,
-      "summary": "原车电台有读数时，底栏与大卡同步显示频率，底栏可暂停、播放和切台。时音仍暂停时可点「打开时音」到应用内播放。一台 LX 已验频率同步、暂停和时音恢复路径，实际调台待验。仅更新桌面。",
-      "title": "LX 桌面 Beta 56",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.119/lx-desktop-code105.apk",
-      "versionCode": 105,
-      "versionName": "0.25.2-lx-beta56"
+      "sha256": "8c71267ec0c0f201dce7df5249e69b8c2ed8d51416cabb410bf8a855be6be94f",
+      "size": 180550645,
+      "summary": "LX 桌面 Beta 57 内置小安。驻车后在「桌面与外观」选小安，点首页语音框试报时，可另开免费聊天。新增分通道音量。默认保留原车语音，联网默认关闭。实车收音、音量和网络待验。",
+      "title": "LX 桌面 Beta 57",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.120/lx-desktop-code106.apk",
+      "versionCode": 106,
+      "versionName": "0.25.2-lx-beta57"
     }
   ],
   "mainVersionCode": 26000368,
   "relayVersionCode": 730,
-  "release": "v0.24.119",
+  "release": "v0.24.120",
   "schema": 1,
-  "version": "v0.24.119"
+  "version": "v0.24.120"
 }
