@@ -16,18 +16,18 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "ea2f703373a5fdb9c364dba89e72098a2892715d281bbe45a3b42495b93d4948",
-      "size": 22443359,
-      "summary": "显示适配新增酷狗概念版，需转接包 726。媒体卡保留完整封面，支持播放器提供的同步歌词。音乐与电台可查看控制能力。桌面诊断增加应用列表首次布局耗时。显示、触摸和媒体控制待实车验证。",
-      "title": "LX 桌面 Beta 51",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.115/lx-desktop-code100.apk",
-      "versionCode": 100,
-      "versionName": "0.25.2-lx-beta51"
+      "sha256": "e1f353aa239c6fd0281263774b93716e56f2e042488a1db44bedfdf8a75e3214",
+      "size": 22476239,
+      "summary": "设为默认桌面后，第三方应用默认全屏。在「设置中心 → 显示适配」可关闭或排除。搭配转接包 728 和高德 366。原车 QQ 音乐支持同步歌词。",
+      "title": "LX 桌面 Beta 53",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.116/lx-desktop-code102.apk",
+      "versionCode": 102,
+      "versionName": "0.25.2-lx-beta53"
     }
   ],
-  "mainVersionCode": 26000364,
-  "relayVersionCode": 726,
-  "release": "v0.24.115",
+  "mainVersionCode": 26000366,
+  "relayVersionCode": 728,
+  "release": "v0.24.116",
   "schema": 1,
-  "version": "v0.24.115"
+  "version": "v0.24.116"
 }

@@ -1,3 +1,17 @@
+## v0.24.116 · 超级高德 366、LX 转接包 728 与 LX 桌面 Beta 53（102）
+
+**[超级高德 366](https://github.com/i6941/super-amap/releases/download/v0.24.116/super-amap-code26000366.apk)** · **[LX 转接包 728](https://github.com/i6941/super-amap/releases/download/v0.24.116/aion-lx-amap-relay-code728.apk)** · **[LX 桌面 Beta 53（102）](https://github.com/i6941/super-amap/releases/download/v0.24.116/lx-desktop-code102.apk)**
+
+请驻车并结束导航后，依次更新主包、转接包和桌面。桌面可选。保留原车默认桌面时，高德继续避让原车栏。
+
+- **第三方应用全屏。** 将 LX 设为默认桌面后，已装和新装的普通第三方应用默认启用全屏，原车系统应用保留原样。悬浮三键提供返回、主页和应用列表，可以拖动。在「设置中心 → 显示适配」可单独排除应用或关闭自动全屏。卸载转接包前请先关闭。固定竖屏应用仍可能显示不全。
+- **高德主屏。** 跟随全屏设置切换布局，不用换包。实车验证了全屏、单独排除后恢复避让、再切回全屏。修正扩展工具安装后的版本判断。车机缺少安装授权页时，可在桌面更新页选「用高德安装」，按提示确认。
+- **原车 QQ 音乐。** 歌曲提供同步歌词时，封面旁可看两行，点「歌词」看三行大字，点「封面」切回。其他播放器和曲目以实际提供的内容为准。
+
+一台 LX 实测高德、酷狗概念版安卓版和 MyTVB 全屏后可用悬浮主页键回到 LX，原车 QQ 音乐歌词随播放变化。跨重启、其他固件、自动 360 和导航中表现待复验。**360 试开仍可能没有画面**，本版未改打开指令。遇到无画面、黑屏或触控无效，请关闭自动 360，使用原车实体键。语音测试 11、手机反馈 2 不变。
+
+感谢 Open Car Project 贡献者、金牌测试车友「树叶」、车友「我要去钓蟹」和参与反馈、实测的车友。
+
 ## v0.24.115 · LX 桌面 Beta 51（100）与转接包 726 · 应用显示与媒体卡
 
 **[超级高德 364](https://github.com/i6941/super-amap/releases/download/v0.24.115/super-amap-code26000364.apk)** · **[LX 转接包 726](https://github.com/i6941/super-amap/releases/download/v0.24.115/aion-lx-amap-relay-code726.apk)** · **[LX 桌面 Beta 51（100）](https://github.com/i6941/super-amap/releases/download/v0.24.115/lx-desktop-code100.apk)**
