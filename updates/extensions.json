@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "3fd99a2cea6f973cdca1f7ffde940d7e5084ae2786e1298f97cc77550eadfd2c",
-      "size": 42062901,
-      "summary": "小安桌面 Beta 61。首次使用请阅读风险提示。快速反馈和车辆配置可在桌面预览后发送，故障自动分享默认关闭。音乐自动跟随，常用播放器移到系统设置。改善小安短句收音和点歌提示。请安全停车结束导航后再安装，语音键、歌词和车机稳定性待实车验证。",
-      "title": "小安桌面 Beta 61",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.124/lx-desktop-code110.apk",
-      "versionCode": 110,
-      "versionName": "0.25.2-lx-beta61"
+      "sha256": "e32a3a36dfd105a8810847ac4cb837d9ed046777b79ae4106e90318bef63ba5e",
+      "size": 42079285,
+      "summary": "小安桌面 Beta 62。驻车后可在诊断与反馈中直接配对手机。已绑定的手机可照常反馈，需要在桌面管理时用原手机同步一次。新版手机反馈 App 和网页每条可附 6 张照片。车机只更新桌面，请驻车并结束导航后再安装。本版待实车验证。",
+      "title": "小安桌面 Beta 62",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.125/lx-desktop-code111.apk",
+      "versionCode": 111,
+      "versionName": "0.25.2-lx-beta62"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -27,7 +27,7 @@
   ],
   "mainVersionCode": 26000368,
   "relayVersionCode": 730,
-  "release": "v0.24.124",
+  "release": "v0.24.125",
   "schema": 1,
-  "version": "v0.24.124"
+  "version": "v0.24.125"
 }
