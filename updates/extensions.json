@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "d3491d0bfcaf925a68649131cb4f0fdb70513b63a8ef91522a50892106c254e2",
-      "size": 49354686,
-      "summary": "打开应用更新就会检查版本和大小，关闭后台检查也有效。小安语音包检查失败可重试，首次下载仍需手动点击。移除旧语音测试下载项。仅更新桌面，建议驻车后安装。",
-      "title": "LX 桌面 Beta 60",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.123/lx-desktop-code109.apk",
-      "versionCode": 109,
-      "versionName": "0.25.2-lx-beta60"
+      "sha256": "3fd99a2cea6f973cdca1f7ffde940d7e5084ae2786e1298f97cc77550eadfd2c",
+      "size": 42062901,
+      "summary": "小安桌面 Beta 61。首次使用请阅读风险提示。快速反馈和车辆配置可在桌面预览后发送，故障自动分享默认关闭。音乐自动跟随，常用播放器移到系统设置。改善小安短句收音和点歌提示。请安全停车结束导航后再安装，语音键、歌词和车机稳定性待实车验证。",
+      "title": "小安桌面 Beta 61",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.124/lx-desktop-code110.apk",
+      "versionCode": 110,
+      "versionName": "0.25.2-lx-beta61"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -27,7 +27,7 @@
   ],
   "mainVersionCode": 26000368,
   "relayVersionCode": 730,
-  "release": "v0.24.123",
+  "release": "v0.24.124",
   "schema": 1,
-  "version": "v0.24.123"
+  "version": "v0.24.124"
 }
