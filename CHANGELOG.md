@@ -1,3 +1,17 @@
+## v0.24.123 · LX 桌面 Beta 60（109）进入更新页自动检查
+
+**[下载 LX 桌面 Beta 60](https://github.com/i6941/super-amap/releases/download/v0.24.123/lx-desktop-code109.apk)** · [小安语音包 1（可选）](https://github.com/i6941/super-amap/releases/download/v0.24.122/lx-voice-pack-code1.apk) · [首次安装说明](https://github.com/i6941/super-amap#packages) · [高德和转接包下载](https://github.com/i6941/super-amap/releases/tag/v0.24.118)
+
+本次只更新桌面，约 47 MiB。请驻车、结束导航后安装。仍用 Beta 59 的车友，可先点右上角「检查更新」。
+
+- 打开「设置中心 → 应用与更新 → 应用更新」会自动检查版本和大小，关闭后台检查也有效。已有下载时会等任务结束，保留原来的下载偏好。
+- 小安语音包首次下载需手动点「下载」。检查时有提示，失败可点「重试」。下载完成点「使用语音包」，再到「桌面与外观 → 语音助手」选择「小安」并允许麦克风。约 322 MiB，建议连 Wi-Fi。已启用语音包 1 的车友无需重下。
+- 超级高德刷新扩展列表后不再提供「超级语音」旧测试下载。已安装的工具不会被卸载，旧版桌面可能仍显示旧行。超级高德 368、LX 转接包 730、小安语音包 1 和手机反馈 2 沿用。
+
+已完成桌面构建、验签和离线更新流程测试。车机联网下载、切页后恢复、语音常驻唤醒和方向盘长按仍待实车验证。安装不会更改默认桌面。自动 360 默认关闭，旧版方式可能黑屏或触控失效，建议使用原车实体键。
+
+感谢 Open Car Project、sherpa-onnx、MeloTTS 和 Piper 项目贡献者、金牌测试车友「树叶」、车友「我要去钓蟹」和参与反馈、实测的车友。语音包内的小雅语音仅供非商业使用。
+
 ## v0.24.122 · LX 桌面 Beta 59（108）与小安语音包 1
 
 **[下载 LX 桌面 Beta 59](https://github.com/i6941/super-amap/releases/download/v0.24.122/lx-desktop-code108.apk)** · [小安语音包 1（可选）](https://github.com/i6941/super-amap/releases/download/v0.24.122/lx-voice-pack-code1.apk) · [首次安装说明](https://github.com/i6941/super-amap#packages) · [高德和转接包下载](https://github.com/i6941/super-amap/releases/tag/v0.24.118)
