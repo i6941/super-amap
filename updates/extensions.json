@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "4622f30bc77ff9020a6aca6c823616df79aebc0a3fa27b746544a36e46e5a502",
+      "sha256": "a094276fdfcf05dd1965d0da2cc39c3ecebd34686bdb8626dea7e71bb94e6298",
       "size": 47297825,
-      "summary": "修复设置、应用更新和语音聊天配置可能被原车栏误拦点击的问题。已保留用户确认和系统授权。请驻车覆盖升级，实车待验。",
-      "title": "小安桌面 Beta 66",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.130/lx-desktop-code115.apk",
-      "versionCode": 115,
-      "versionName": "0.25.2-lx-beta66"
+      "summary": "小安听懂更多风量和查询说法。可以问正在播放什么、音量和剩余续航，点歌沿用常用播放器。连续指令中不支持的动作会说明原因。车窗和大灯仍请用原车控制。语音包 2 无需重装，实车收音和点歌待验证。",
+      "title": "小安桌面 Beta 67",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.131/lx-desktop-code116.apk",
+      "versionCode": 116,
+      "versionName": "0.25.2-lx-beta67"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -25,11 +25,11 @@
       "versionName": "1"
     }
   ],
-  "mainVersionCode": 26000372,
+  "mainVersionCode": 26000373,
   "relayVersionCode": 731,
-  "release": "v0.24.130",
+  "release": "v0.24.131",
   "schema": 1,
-  "version": "v0.24.130",
+  "version": "v0.24.131",
   "voicePack2": {
     "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
     "id": "lx-voice-pack",
