@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "157b708a86e01c08912680781bfa449b9011c83912ed981f58e982d9f4289eb5",
-      "size": 42128437,
-      "summary": "小安桌面 Beta 64。桌面动态续航默认开启。设为默认桌面后，驻车时可单独允许精确定位，不开地图也能学习。跳过后可在「导航与仪表」补开，关闭会清除桌面学习摘要。估算仅供参考，请驻车更新。实车待验。",
-      "title": "小安桌面 Beta 64",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.128/lx-desktop-code113.apk",
-      "versionCode": 113,
-      "versionName": "0.25.2-lx-beta64"
+      "sha256": "6c3b3fc0907adbf42fc989fe5c42e6619949a32d058443a9a0ff4bfcd7ba06e7",
+      "size": 47297825,
+      "summary": "改善首次确认和更新提示。语音可点歌、选常用播放器，轻声识别有调整。请先升级桌面，再选装语音包 2。方向盘长按和实车响应待验。",
+      "title": "小安桌面 Beta 65",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.129/lx-desktop-code114.apk",
+      "versionCode": 114,
+      "versionName": "0.25.2-lx-beta65"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -25,9 +25,21 @@
       "versionName": "1"
     }
   ],
-  "mainVersionCode": 26000370,
+  "mainVersionCode": 26000371,
   "relayVersionCode": 731,
-  "release": "v0.24.128",
+  "release": "v0.24.129",
   "schema": 1,
-  "version": "v0.24.128"
+  "version": "v0.24.129",
+  "voicePack2": {
+    "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
+    "id": "lx-voice-pack",
+    "package": "xyz.aaron.aionlx.voicepack",
+    "sha256": "bb74370f8d0085a9782cf2c602e4d8116ad5591b03bc20f154671c40c6d818f4",
+    "size": 74847639,
+    "summary": "请先更新小安桌面到 Beta 65 或更高版。新版约 71 MiB，可在桌面与外观选苏晴、林溪或陆川。驻车后更新。",
+    "title": "小安语音包",
+    "url": "https://github.com/i6941/super-amap/releases/download/v0.24.129/lx-voice-pack-code2.apk",
+    "versionCode": 2,
+    "versionName": "2"
+  }
 }
