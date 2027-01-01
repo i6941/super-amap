@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "755003c220cb6caf5fd28596efe4831aba5b8c377e44720f5a02ffb3f71450db",
-      "size": 47297825,
-      "summary": "搭配 LX 转接包 732，减少安装时来回切换高德。桌面有权限时继续用系统安装器，无权限时可直接在小安确认。旧版若仍提示用高德安装，请先在高德里更新转接包和桌面。实车待验证。",
-      "title": "小安桌面 Beta 68",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.132/lx-desktop-code117.apk",
-      "versionCode": 117,
-      "versionName": "0.25.2-lx-beta68"
+      "sha256": "a983d2826debb7156018543a5ae0e839b6a769982f0086437f0fa97dc7c2a951",
+      "size": 47314209,
+      "summary": "配合转接包 733，可连问电量和续航、问到达时间、指定时音点歌、切换本地电台。导航播报盖住人声时可能需要重说。语音包 2 无需重装。实车待验。",
+      "title": "小安桌面 Beta 69",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.133/lx-desktop-code118.apk",
+      "versionCode": 118,
+      "versionName": "0.25.2-lx-beta69"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -26,10 +26,10 @@
     }
   ],
   "mainVersionCode": 26000373,
-  "relayVersionCode": 732,
-  "release": "v0.24.132",
+  "relayVersionCode": 733,
+  "release": "v0.24.133",
   "schema": 1,
-  "version": "v0.24.132",
+  "version": "v0.24.133",
   "voicePack2": {
     "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
     "id": "lx-voice-pack",
