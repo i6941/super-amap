@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "07a8beb1ec44376c525e623956916f613fa57a91e92f27b02d0da24c2cfe7f35",
-      "size": 42095669,
-      "summary": "小安桌面 Beta 63。可在「诊断与反馈」写公开文字，预览确认后发布到 GitHub。照片请用手机私密反馈，旧绑定继续有效。手动下载优先复用已有任务和缓存，符合条件时由小安下载。本次只更新桌面，请驻车并结束导航后安装。待实车验证。",
-      "title": "小安桌面 Beta 63",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.126/lx-desktop-code112.apk",
-      "versionCode": 112,
-      "versionName": "0.25.2-lx-beta63"
+      "sha256": "157b708a86e01c08912680781bfa449b9011c83912ed981f58e982d9f4289eb5",
+      "size": 42128437,
+      "summary": "小安桌面 Beta 64。桌面动态续航默认开启。设为默认桌面后，驻车时可单独允许精确定位，不开地图也能学习。跳过后可在「导航与仪表」补开，关闭会清除桌面学习摘要。估算仅供参考，请驻车更新。实车待验。",
+      "title": "小安桌面 Beta 64",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.128/lx-desktop-code113.apk",
+      "versionCode": 113,
+      "versionName": "0.25.2-lx-beta64"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -25,9 +25,9 @@
       "versionName": "1"
     }
   ],
-  "mainVersionCode": 26000369,
+  "mainVersionCode": 26000370,
   "relayVersionCode": 731,
-  "release": "v0.24.127",
+  "release": "v0.24.128",
   "schema": 1,
-  "version": "v0.24.127"
+  "version": "v0.24.128"
 }
