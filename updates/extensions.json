@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "65fc0d9d4d97d50d0d75d5dcf4cb5cffa2968eb8b3d9b2d955b547f09d08c516",
-      "size": 47330593,
-      "summary": "可查车窗和驾驶模式，本地口令最多五项。驻车单扇车窗控制需另行开启，默认关闭，未实车验证。其他人声音也可能触发，有夹伤风险，请确认防夹正常、窗边无人。小安优先复核本地安装包。仅更新桌面，语音包 2 不变。",
-      "title": "小安桌面 Beta 71",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.135/lx-desktop-code120.apk",
-      "versionCode": 120,
-      "versionName": "0.25.2-lx-beta71"
+      "sha256": "04fd68c7025d24afa990c1814b209e133141e68e884c1849a28ad14314f59a44",
+      "size": 47346977,
+      "summary": "在「应用与更新 → 更新偏好」查看由谁预下载，管理小安的下载缓存。配合地图 374 减少重复下载，网络中断后可尝试续传。请驻车更新，安装仍需手动确认，实车待验。",
+      "title": "小安桌面 Beta 72",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.136/lx-desktop-code121.apk",
+      "versionCode": 121,
+      "versionName": "0.25.2-lx-beta72"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -25,11 +25,11 @@
       "versionName": "1"
     }
   ],
-  "mainVersionCode": 26000373,
+  "mainVersionCode": 26000374,
   "relayVersionCode": 733,
-  "release": "v0.24.135",
+  "release": "v0.24.136",
   "schema": 1,
-  "version": "v0.24.135",
+  "version": "v0.24.136",
   "voicePack2": {
     "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
     "id": "lx-voice-pack",
