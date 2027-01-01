@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "6c3b3fc0907adbf42fc989fe5c42e6619949a32d058443a9a0ff4bfcd7ba06e7",
+      "sha256": "4622f30bc77ff9020a6aca6c823616df79aebc0a3fa27b746544a36e46e5a502",
       "size": 47297825,
-      "summary": "改善首次确认和更新提示。语音可点歌、选常用播放器，轻声识别有调整。请先升级桌面，再选装语音包 2。方向盘长按和实车响应待验。",
-      "title": "小安桌面 Beta 65",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.129/lx-desktop-code114.apk",
-      "versionCode": 114,
-      "versionName": "0.25.2-lx-beta65"
+      "summary": "修复设置、应用更新和语音聊天配置可能被原车栏误拦点击的问题。已保留用户确认和系统授权。请驻车覆盖升级，实车待验。",
+      "title": "小安桌面 Beta 66",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.130/lx-desktop-code115.apk",
+      "versionCode": 115,
+      "versionName": "0.25.2-lx-beta66"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -25,11 +25,11 @@
       "versionName": "1"
     }
   ],
-  "mainVersionCode": 26000371,
+  "mainVersionCode": 26000372,
   "relayVersionCode": 731,
-  "release": "v0.24.129",
+  "release": "v0.24.130",
   "schema": 1,
-  "version": "v0.24.129",
+  "version": "v0.24.130",
   "voicePack2": {
     "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
     "id": "lx-voice-pack",
