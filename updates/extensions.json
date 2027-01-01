@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "02fb73555343a80669ed211f4b54e26146529392d8cff4aee047c7df4109b42e",
-      "size": 47314209,
-      "summary": "配合转接包 733，可连问电量和续航、问到达时间、指定时音点歌、切换本地电台。导航播报盖住人声时可能需要重说。语音包 2 无需重装。实车待验。",
-      "title": "小安桌面 Beta 70",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.134/lx-desktop-code119.apk",
-      "versionCode": 119,
-      "versionName": "0.25.2-lx-beta70"
+      "sha256": "65fc0d9d4d97d50d0d75d5dcf4cb5cffa2968eb8b3d9b2d955b547f09d08c516",
+      "size": 47330593,
+      "summary": "可查车窗和驾驶模式，本地口令最多五项。驻车单扇车窗控制需另行开启，默认关闭，未实车验证。其他人声音也可能触发，有夹伤风险，请确认防夹正常、窗边无人。小安优先复核本地安装包。仅更新桌面，语音包 2 不变。",
+      "title": "小安桌面 Beta 71",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.135/lx-desktop-code120.apk",
+      "versionCode": 120,
+      "versionName": "0.25.2-lx-beta71"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -27,9 +27,9 @@
   ],
   "mainVersionCode": 26000373,
   "relayVersionCode": 733,
-  "release": "v0.24.134",
+  "release": "v0.24.135",
   "schema": 1,
-  "version": "v0.24.134",
+  "version": "v0.24.135",
   "voicePack2": {
     "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
     "id": "lx-voice-pack",
