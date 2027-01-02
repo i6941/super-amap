@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "ba322d69f5d13fc144a70e5c5743ad2e4bb1d381a08ba3af25cf96ca7d79a5a8",
-      "size": 47445281,
-      "summary": "小安桌面 Beta 75。在「系统设置 → 应用权限」查看第三方应用权限。搭配转接包 734 查看悬浮窗和修改系统设置状态，缺少系统授权页时可尝试确认单张高德地图卡。未授权可只看转向。驻车后更新，实车兼容性待验证。",
-      "title": "小安桌面 Beta 75",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.139/lx-desktop-code124.apk",
-      "versionCode": 124,
-      "versionName": "0.25.2-lx-beta75"
+      "sha256": "9118dae1ae0a5a8090bb425ae0383a3a867652367ba8c1d952418abbf081d0a0",
+      "size": 47461665,
+      "summary": "优化断句。可选「增强拾音」，驻车校准后日常对话显示来声方向。不支持时回退单声道。搭配转接包 735 可查看钥匙晚到时的档案选择。语音包 2 不变。实车效果待验。",
+      "title": "小安桌面 Beta 77",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.140/lx-desktop-code126.apk",
+      "versionCode": 126,
+      "versionName": "0.25.2-lx-beta77"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -26,10 +26,10 @@
     }
   ],
   "mainVersionCode": 26000374,
-  "relayVersionCode": 734,
-  "release": "v0.24.139",
+  "relayVersionCode": 735,
+  "release": "v0.24.140",
   "schema": 1,
-  "version": "v0.24.139",
+  "version": "v0.24.140",
   "voicePack2": {
     "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
     "id": "lx-voice-pack",
