@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "04fd68c7025d24afa990c1814b209e133141e68e884c1849a28ad14314f59a44",
-      "size": 47346977,
-      "summary": "在「应用与更新 → 更新偏好」查看由谁预下载，管理小安的下载缓存。配合地图 374 减少重复下载，网络中断后可尝试续传。请驻车更新，安装仍需手动确认，实车待验。",
-      "title": "小安桌面 Beta 72",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.136/lx-desktop-code121.apk",
-      "versionCode": 121,
-      "versionName": "0.25.2-lx-beta72"
+      "sha256": "f06c76b08feb90adeb8150f69eb8e6d861a6d05cb4184928dbd190a1b66a9020",
+      "size": 47412513,
+      "summary": "小安桌面 Beta 73。车辆、音乐和高德地图可选两张并交换位置，地图卡需系统支持。新增驻车只读核对原车信号，过滤异常原车剩余续航。实车待验，停稳挂 P 挡并结束导航、环视和通话后再更新。",
+      "title": "小安桌面 Beta 73",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.137/lx-desktop-code122.apk",
+      "versionCode": 122,
+      "versionName": "0.25.2-lx-beta73"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -27,9 +27,9 @@
   ],
   "mainVersionCode": 26000374,
   "relayVersionCode": 733,
-  "release": "v0.24.136",
+  "release": "v0.24.137",
   "schema": 1,
-  "version": "v0.24.136",
+  "version": "v0.24.137",
   "voicePack2": {
     "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
     "id": "lx-voice-pack",
