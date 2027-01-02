@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "50bdd8cabcfbc1aa1d5481d7bcc51812137cfaaf9791ec8871f7fb8825f23e36",
-      "size": 47510817,
-      "summary": "车灯页换回首页的银色 AION LX，转向灯调成暖黄。灯光固定视角，原车门窗仍可旋转。停稳挂 P 挡后从「控制中心 → 车况」查看。仅更新桌面，实车待验。",
-      "title": "小安桌面 Beta 80",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.143/lx-desktop-code129.apk",
-      "versionCode": 129,
-      "versionName": "0.25.2-lx-beta80"
+      "sha256": "aff98ffefbdd1a260df5fd7e6e6c181f9b506c00b57e04da84e552a495bb5765",
+      "size": 47543585,
+      "summary": "首页和车况页优先跟随灯光、车门等变化，未收到通知时回读，不模拟转向闪烁。仅更新桌面，实车待验。请停稳并结束导航后安装。",
+      "title": "小安桌面 Beta 81",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.144/lx-desktop-code130.apk",
+      "versionCode": 130,
+      "versionName": "0.25.2-lx-beta81"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -27,9 +27,9 @@
   ],
   "mainVersionCode": 26000374,
   "relayVersionCode": 736,
-  "release": "v0.24.143",
+  "release": "v0.24.144",
   "schema": 1,
-  "version": "v0.24.143",
+  "version": "v0.24.144",
   "voicePack2": {
     "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
     "id": "lx-voice-pack",
