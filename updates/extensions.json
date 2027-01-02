@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "9118dae1ae0a5a8090bb425ae0383a3a867652367ba8c1d952418abbf081d0a0",
-      "size": 47461665,
-      "summary": "优化断句。可选「增强拾音」，驻车校准后日常对话显示来声方向。不支持时回退单声道。搭配转接包 735 可查看钥匙晚到时的档案选择。语音包 2 不变。实车效果待验。",
-      "title": "小安桌面 Beta 77",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.140/lx-desktop-code126.apk",
-      "versionCode": 126,
-      "versionName": "0.25.2-lx-beta77"
+      "sha256": "5bcdb99bf6167528ebe07e7a31e16c77298ea8eab69228cab6ce70bef31da8c9",
+      "size": 47494433,
+      "summary": "小安桌面 127 调整首页、控制中心、抽屉和设置。动态续航、语音与媒体页面可独立打开。支持原车动态壁纸和车况读取的车型，通电挂 P 挡停稳后可在「控制中心 → 车况」查看 3D 车模，仅供参考。实车显示和信号待验证。已装语音包 2 无需重装。",
+      "title": "小安桌面 Beta 78",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.141/lx-desktop-code127.apk",
+      "versionCode": 127,
+      "versionName": "0.25.2-lx-beta78"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -27,9 +27,9 @@
   ],
   "mainVersionCode": 26000374,
   "relayVersionCode": 735,
-  "release": "v0.24.140",
+  "release": "v0.24.141",
   "schema": 1,
-  "version": "v0.24.140",
+  "version": "v0.24.141",
   "voicePack2": {
     "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
     "id": "lx-voice-pack",
