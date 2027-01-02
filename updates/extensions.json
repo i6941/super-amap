@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "5bcdb99bf6167528ebe07e7a31e16c77298ea8eab69228cab6ce70bef31da8c9",
-      "size": 47494433,
-      "summary": "小安桌面 127 调整首页、控制中心、抽屉和设置。动态续航、语音与媒体页面可独立打开。支持原车动态壁纸和车况读取的车型，通电挂 P 挡停稳后可在「控制中心 → 车况」查看 3D 车模，仅供参考。实车显示和信号待验证。已装语音包 2 无需重装。",
-      "title": "小安桌面 Beta 78",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.141/lx-desktop-code127.apk",
-      "versionCode": 127,
-      "versionName": "0.25.2-lx-beta78"
+      "sha256": "2d89fb9ff80cb1a4a76b192ead371797a7ec324526daf971cec3f778101c1835",
+      "size": 47527201,
+      "summary": "小安桌面 128 新增驻车灯光视图，在「控制中心 → 车况 → 3D 车模」拖动查看。调整语音窗口，搭配转接包 736 可独立读取原车右屏和调试连接。语音包 2 无需重装。实车效果待验。",
+      "title": "小安桌面 Beta 79",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.142/lx-desktop-code128.apk",
+      "versionCode": 128,
+      "versionName": "0.25.2-lx-beta79"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -26,10 +26,10 @@
     }
   ],
   "mainVersionCode": 26000374,
-  "relayVersionCode": 735,
-  "release": "v0.24.141",
+  "relayVersionCode": 736,
+  "release": "v0.24.142",
   "schema": 1,
-  "version": "v0.24.141",
+  "version": "v0.24.142",
   "voicePack2": {
     "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
     "id": "lx-voice-pack",
