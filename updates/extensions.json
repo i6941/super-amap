@@ -4,13 +4,13 @@
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
       "id": "lx-desktop",
       "package": "xyz.aaron.aionlx.desktop",
-      "sha256": "f06c76b08feb90adeb8150f69eb8e6d861a6d05cb4184928dbd190a1b66a9020",
+      "sha256": "bd2b67af12266bde88efa6f2c1da7d1bad7d8a468c9096e1a6134a96f4e56ae6",
       "size": 47412513,
-      "summary": "小安桌面 Beta 73。车辆、音乐和高德地图可选两张并交换位置，地图卡需系统支持。新增驻车只读核对原车信号，过滤异常原车剩余续航。实车待验，停稳挂 P 挡并结束导航、环视和通话后再更新。",
-      "title": "小安桌面 Beta 73",
-      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.137/lx-desktop-code122.apk",
-      "versionCode": 122,
-      "versionName": "0.25.2-lx-beta73"
+      "summary": "小安桌面 Beta 74。地图卡可点「只看转向」，从「控制中心 → 卡片组合」重新开启地图画面。语音控制车窗默认关闭，注意车外声音和夹伤风险。实车待验，请停稳挂 P 挡并结束导航、环视和通话后再更新。",
+      "title": "小安桌面 Beta 74",
+      "url": "https://github.com/i6941/super-amap/releases/download/v0.24.138/lx-desktop-code123.apk",
+      "versionCode": 123,
+      "versionName": "0.25.2-lx-beta74"
     },
     {
       "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
@@ -27,9 +27,9 @@
   ],
   "mainVersionCode": 26000374,
   "relayVersionCode": 733,
-  "release": "v0.24.137",
+  "release": "v0.24.138",
   "schema": 1,
-  "version": "v0.24.137",
+  "version": "v0.24.138",
   "voicePack2": {
     "certificateSha256": "2eb83fbdc4f257b14f9be0f6c56da84b5375565346a827818d653237aa42b2d5",
     "id": "lx-voice-pack",
